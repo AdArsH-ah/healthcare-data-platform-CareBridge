@@ -1,0 +1,4 @@
+as_of_date,patient_id,city,source_system,version_number,effective_from,effective_to,current_flag,is_deleted
+2024-05-01 00:00:00,PAT-00001,Mumbai,SQL_EHR_WEST,1,2024-01-07 00:00:00,2024-06-15 09:59:59,False,False
+2024-08-01 00:00:00,PAT-00001,Bengaluru,SQL_EHR_SOUTH,2,2024-06-15 10:00:00,2024-11-20 14:29:59,False,False
+2025-03-01 00:00:00,PAT-00001,Hyderabad,SQL_EHR_SOUTH,3,2024-11-20 14:30:00,9999-12-31 23:59:59,True,False

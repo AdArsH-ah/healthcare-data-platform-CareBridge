@@ -1,0 +1,181 @@
+bill_month,clinic_id,clinic_name,city,total_bills,gross_revenue,total_discounts,net_revenue
+2025-03,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,46,306337.08,19237.72,287099.36
+2025-03,CLN-005,CareBridge Connaught Care Centre,Delhi,37,260767.9,14986.95,245780.95
+2025-03,CLN-001,CareBridge Central Hospital,Mumbai,46,258596.02,16263.86,242332.16
+2025-03,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,41,251092.69,17442.81,233649.88
+2025-03,CLN-002,CareBridge Andheri Diagnostics,Mumbai,36,238730.31,15486.95,223243.36
+2025-03,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,41,236083.06,22009.37,214073.69
+2025-03,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,25,176233.61,6968.0,169265.61
+2025-03,CLN-006,CareBridge Saket Specialty Clinic,Delhi,29,168229.95,9164.45,159065.5
+2025-03,CLN-011,CareBridge Anna Nagar Care,Chennai,21,112915.83,7994.17,104921.66
+2025-03,CLN-010,CareBridge Kothrud Wellness Hub,Pune,18,105071.48,5859.22,99212.26
+2025-03,CLN-009,CareBridge Baner Family Clinic,Pune,24,104367.29,6020.35,98346.94
+2025-03,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,14,99453.9,6785.03,92668.87
+2025-02,CLN-001,CareBridge Central Hospital,Mumbai,56,322722.88,23439.28,299283.6
+2025-02,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,41,309983.83,12097.67,297886.16
+2025-02,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,53,298633.41,13949.66,284683.75
+2025-02,CLN-005,CareBridge Connaught Care Centre,Delhi,43,277175.06,12661.32,264513.74
+2025-02,CLN-002,CareBridge Andheri Diagnostics,Mumbai,37,233451.45,17383.91,216067.54
+2025-02,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,31,221116.13,12740.8,208375.33
+2025-02,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,27,162675.72,7188.89,155486.83
+2025-02,CLN-006,CareBridge Saket Specialty Clinic,Delhi,27,155601.63,10778.46,144823.17
+2025-02,CLN-009,CareBridge Baner Family Clinic,Pune,24,148207.04,6104.33,142102.71
+2025-02,CLN-011,CareBridge Anna Nagar Care,Chennai,23,143703.59,6470.3,137233.29
+2025-02,CLN-010,CareBridge Kothrud Wellness Hub,Pune,17,116958.28,8847.29,108110.99
+2025-02,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,13,93390.85,5788.99,87601.86
+2025-01,CLN-001,CareBridge Central Hospital,Mumbai,66,445553.52,24150.77,421402.75
+2025-01,CLN-002,CareBridge Andheri Diagnostics,Mumbai,55,364444.44,23226.57,341217.87
+2025-01,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,54,328411.95,22966.04,305445.91
+2025-01,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,45,288076.75,22452.61,265624.14
+2025-01,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,42,247537.37,13484.73,234052.64
+2025-01,CLN-005,CareBridge Connaught Care Centre,Delhi,40,235629.11,16655.29,218973.82
+2025-01,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,29,206880.73,11537.67,195343.06
+2025-01,CLN-006,CareBridge Saket Specialty Clinic,Delhi,27,172101.83,16092.75,156009.08
+2025-01,CLN-009,CareBridge Baner Family Clinic,Pune,23,161834.76,10711.91,151122.85
+2025-01,CLN-011,CareBridge Anna Nagar Care,Chennai,21,138497.88,8816.2,129681.68
+2025-01,CLN-010,CareBridge Kothrud Wellness Hub,Pune,18,111478.75,6904.51,104574.24
+2025-01,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,13,94066.27,4549.12,89517.15
+2024-12,CLN-001,CareBridge Central Hospital,Mumbai,64,389660.51,27011.52,362648.99
+2024-12,CLN-002,CareBridge Andheri Diagnostics,Mumbai,48,318654.8,13060.66,305594.14
+2024-12,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,51,310723.77,9174.03,301549.74
+2024-12,CLN-005,CareBridge Connaught Care Centre,Delhi,46,305089.49,18469.74,286619.75
+2024-12,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,37,262500.34,21106.34,241394.0
+2024-12,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,47,259167.79,20956.62,238211.17
+2024-12,CLN-006,CareBridge Saket Specialty Clinic,Delhi,34,238081.48,14194.63,223886.85
+2024-12,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,33,214189.88,9512.67,204677.21
+2024-12,CLN-010,CareBridge Kothrud Wellness Hub,Pune,23,162206.76,11921.73,150285.03
+2024-12,CLN-009,CareBridge Baner Family Clinic,Pune,18,97854.33,7870.02,89984.31
+2024-12,CLN-011,CareBridge Anna Nagar Care,Chennai,14,89129.41,5385.58,83743.83
+2024-12,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,11,72156.2,1508.74,70647.46
+2024-11,CLN-001,CareBridge Central Hospital,Mumbai,72,443313.96,28329.88,414984.08
+2024-11,CLN-002,CareBridge Andheri Diagnostics,Mumbai,52,373239.03,24712.46,348526.57
+2024-11,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,47,309952.24,15277.52,294674.72
+2024-11,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,46,280108.58,24284.21,255824.37
+2024-11,CLN-005,CareBridge Connaught Care Centre,Delhi,43,273793.64,18083.98,255709.66
+2024-11,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,40,255032.42,10704.35,244328.07
+2024-11,CLN-006,CareBridge Saket Specialty Clinic,Delhi,36,215280.38,15464.7,199815.68
+2024-11,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,23,143861.19,7860.64,136000.55
+2024-11,CLN-010,CareBridge Kothrud Wellness Hub,Pune,20,132136.75,7245.31,124891.44
+2024-11,CLN-011,CareBridge Anna Nagar Care,Chennai,23,107305.01,6422.98,100882.03
+2024-11,CLN-009,CareBridge Baner Family Clinic,Pune,18,100056.09,7452.76,92603.33
+2024-11,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,10,77782.58,2701.84,75080.74
+2024-10,CLN-001,CareBridge Central Hospital,Mumbai,60,393666.38,26829.89,366836.49
+2024-10,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,50,320497.93,20644.77,299853.16
+2024-10,CLN-005,CareBridge Connaught Care Centre,Delhi,44,299207.69,18444.74,280762.95
+2024-10,CLN-002,CareBridge Andheri Diagnostics,Mumbai,45,257831.78,12379.58,245452.2
+2024-10,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,33,228092.95,14138.72,213954.23
+2024-10,CLN-006,CareBridge Saket Specialty Clinic,Delhi,39,229606.42,19941.95,209664.47
+2024-10,CLN-009,CareBridge Baner Family Clinic,Pune,31,218502.31,22329.35,196172.96
+2024-10,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,31,198965.03,8667.75,190297.28
+2024-10,CLN-010,CareBridge Kothrud Wellness Hub,Pune,30,198660.75,10642.67,188018.08
+2024-10,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,28,189326.09,13769.37,175556.72
+2024-10,CLN-011,CareBridge Anna Nagar Care,Chennai,20,112054.0,7396.82,104657.18
+2024-10,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,13,79301.98,6436.16,72865.82
+2024-09,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,44,309831.07,26096.77,283734.3
+2024-09,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,44,297628.94,16516.1,281112.84
+2024-09,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,40,282513.45,11280.11,271233.34
+2024-09,CLN-001,CareBridge Central Hospital,Mumbai,51,277301.99,23622.68,253679.31
+2024-09,CLN-005,CareBridge Connaught Care Centre,Delhi,36,238644.95,14072.58,224572.37
+2024-09,CLN-002,CareBridge Andheri Diagnostics,Mumbai,42,235056.83,14402.02,220654.81
+2024-09,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,27,174483.07,5815.51,168667.56
+2024-09,CLN-011,CareBridge Anna Nagar Care,Chennai,22,159559.87,6251.81,153308.06
+2024-09,CLN-009,CareBridge Baner Family Clinic,Pune,21,149756.37,9723.33,140033.04
+2024-09,CLN-006,CareBridge Saket Specialty Clinic,Delhi,21,122158.12,10990.48,111167.64
+2024-09,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,16,111290.63,4237.6,107053.03
+2024-09,CLN-010,CareBridge Kothrud Wellness Hub,Pune,13,83983.22,3180.53,80802.69
+2024-08,CLN-001,CareBridge Central Hospital,Mumbai,64,439144.47,28721.97,410422.5
+2024-08,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,56,388378.3,13821.65,374556.65
+2024-08,CLN-002,CareBridge Andheri Diagnostics,Mumbai,55,389180.14,26547.32,362632.82
+2024-08,CLN-005,CareBridge Connaught Care Centre,Delhi,40,280814.81,16980.73,263834.08
+2024-08,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,28,207022.29,13251.28,193771.01
+2024-08,CLN-009,CareBridge Baner Family Clinic,Pune,31,203268.96,9905.17,193363.79
+2024-08,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,35,205132.82,15138.38,189994.44
+2024-08,CLN-010,CareBridge Kothrud Wellness Hub,Pune,31,190876.54,8982.83,181893.71
+2024-08,CLN-006,CareBridge Saket Specialty Clinic,Delhi,31,190198.41,9945.71,180252.7
+2024-08,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,30,171112.56,9218.49,161894.07
+2024-08,CLN-011,CareBridge Anna Nagar Care,Chennai,20,129957.62,9868.49,120089.13
+2024-08,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,9,44649.18,3218.04,41431.14
+2024-07,CLN-001,CareBridge Central Hospital,Mumbai,54,345363.43,24298.55,321064.88
+2024-07,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,43,270302.77,17304.94,252997.83
+2024-07,CLN-002,CareBridge Andheri Diagnostics,Mumbai,42,264671.24,18393.87,246277.37
+2024-07,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,49,252632.29,17441.76,235190.53
+2024-07,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,33,246714.1,11942.21,234771.89
+2024-07,CLN-009,CareBridge Baner Family Clinic,Pune,34,216431.6,10577.91,205853.69
+2024-07,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,35,221359.32,15948.12,205411.2
+2024-07,CLN-006,CareBridge Saket Specialty Clinic,Delhi,35,218566.49,14496.29,204070.2
+2024-07,CLN-005,CareBridge Connaught Care Centre,Delhi,42,215553.47,13075.34,202478.13
+2024-07,CLN-010,CareBridge Kothrud Wellness Hub,Pune,23,146066.69,6579.52,139487.17
+2024-07,CLN-011,CareBridge Anna Nagar Care,Chennai,20,123736.6,6982.8,116753.8
+2024-07,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,8,43035.2,3192.55,39842.65
+2024-06,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,50,342338.29,22219.22,320119.07
+2024-06,CLN-005,CareBridge Connaught Care Centre,Delhi,50,330676.42,29043.22,301633.2
+2024-06,CLN-001,CareBridge Central Hospital,Mumbai,60,317913.93,20994.0,296919.93
+2024-06,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,36,282086.38,8169.14,273917.24
+2024-06,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,39,268970.24,11406.13,257564.11
+2024-06,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,48,249131.24,16207.54,232923.7
+2024-06,CLN-002,CareBridge Andheri Diagnostics,Mumbai,41,247141.68,14309.64,232832.04
+2024-06,CLN-006,CareBridge Saket Specialty Clinic,Delhi,24,158870.43,10232.23,148638.2
+2024-06,CLN-010,CareBridge Kothrud Wellness Hub,Pune,16,128892.25,8149.33,120742.92
+2024-06,CLN-011,CareBridge Anna Nagar Care,Chennai,20,125293.55,7297.99,117995.56
+2024-06,CLN-009,CareBridge Baner Family Clinic,Pune,19,100742.3,5994.4,94747.9
+2024-06,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,10,55485.98,2584.19,52901.79
+2024-05,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,52,384238.45,30215.17,354023.28
+2024-05,CLN-001,CareBridge Central Hospital,Mumbai,56,371275.42,22610.33,348665.09
+2024-05,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,46,306659.56,11936.73,294722.83
+2024-05,CLN-002,CareBridge Andheri Diagnostics,Mumbai,43,302715.43,24147.53,278567.9
+2024-05,CLN-005,CareBridge Connaught Care Centre,Delhi,41,288056.94,16081.93,271975.01
+2024-05,CLN-010,CareBridge Kothrud Wellness Hub,Pune,28,193483.94,10041.46,183442.48
+2024-05,CLN-006,CareBridge Saket Specialty Clinic,Delhi,28,188424.85,8775.47,179649.38
+2024-05,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,26,170915.74,7935.3,162980.44
+2024-05,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,22,150525.6,8200.01,142325.59
+2024-05,CLN-011,CareBridge Anna Nagar Care,Chennai,25,146250.73,8088.1,138162.63
+2024-05,CLN-009,CareBridge Baner Family Clinic,Pune,17,90667.95,7774.28,82893.67
+2024-05,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,13,80344.83,6717.03,73627.8
+2024-04,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,52,342258.03,19604.2,322653.83
+2024-04,CLN-002,CareBridge Andheri Diagnostics,Mumbai,49,335679.47,20994.73,314684.74
+2024-04,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,40,299191.68,13558.13,285633.55
+2024-04,CLN-001,CareBridge Central Hospital,Mumbai,44,292414.13,20481.15,271932.98
+2024-04,CLN-006,CareBridge Saket Specialty Clinic,Delhi,40,242125.55,10098.97,232026.58
+2024-04,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,30,201018.46,15104.6,185913.86
+2024-04,CLN-005,CareBridge Connaught Care Centre,Delhi,33,191237.36,14063.19,177174.17
+2024-04,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,33,187592.22,15855.2,171737.02
+2024-04,CLN-009,CareBridge Baner Family Clinic,Pune,23,122780.75,8783.32,113997.43
+2024-04,CLN-010,CareBridge Kothrud Wellness Hub,Pune,18,93295.54,5668.49,87627.05
+2024-04,CLN-011,CareBridge Anna Nagar Care,Chennai,18,88288.01,3693.49,84594.52
+2024-04,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,11,64459.12,3896.94,60562.18
+2024-03,CLN-001,CareBridge Central Hospital,Mumbai,72,493034.6,27112.6,465922.0
+2024-03,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,49,362712.33,24553.12,338159.21
+2024-03,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,51,340205.57,20518.98,319686.59
+2024-03,CLN-005,CareBridge Connaught Care Centre,Delhi,48,311051.74,26937.46,284114.28
+2024-03,CLN-002,CareBridge Andheri Diagnostics,Mumbai,45,273236.75,14348.41,258888.34
+2024-03,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,35,259810.31,15556.53,244253.78
+2024-03,CLN-006,CareBridge Saket Specialty Clinic,Delhi,41,264429.84,21409.45,243020.39
+2024-03,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,36,234726.84,18334.1,216392.74
+2024-03,CLN-011,CareBridge Anna Nagar Care,Chennai,26,189605.24,8106.17,181499.07
+2024-03,CLN-009,CareBridge Baner Family Clinic,Pune,23,157911.77,6248.32,151663.45
+2024-03,CLN-010,CareBridge Kothrud Wellness Hub,Pune,22,111908.42,6794.91,105113.51
+2024-03,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,13,88499.84,9491.24,79008.6
+2024-02,CLN-001,CareBridge Central Hospital,Mumbai,57,406222.26,22104.79,384117.47
+2024-02,CLN-002,CareBridge Andheri Diagnostics,Mumbai,51,338592.72,17927.36,320665.36
+2024-02,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,46,299728.5,22347.95,277380.55
+2024-02,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,34,248392.48,18831.76,229560.72
+2024-02,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,33,236624.41,13813.12,222811.29
+2024-02,CLN-006,CareBridge Saket Specialty Clinic,Delhi,35,229584.66,13321.71,216262.95
+2024-02,CLN-005,CareBridge Connaught Care Centre,Delhi,42,231647.33,15873.11,215774.22
+2024-02,CLN-009,CareBridge Baner Family Clinic,Pune,26,159263.1,9074.65,150188.45
+2024-02,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,18,128185.62,12779.49,115406.13
+2024-02,CLN-010,CareBridge Kothrud Wellness Hub,Pune,17,118267.16,6117.33,112149.83
+2024-02,CLN-011,CareBridge Anna Nagar Care,Chennai,21,108920.57,5026.63,103893.94
+2024-02,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,12,88668.19,6733.23,81934.96
+2024-01,CLN-001,CareBridge Central Hospital,Mumbai,59,391447.53,22934.66,368512.87
+2024-01,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,54,393135.43,33325.41,359810.02
+2024-01,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,42,277961.79,16885.76,261076.03
+2024-01,CLN-002,CareBridge Andheri Diagnostics,Mumbai,43,273836.5,16073.82,257762.68
+2024-01,CLN-005,CareBridge Connaught Care Centre,Delhi,47,276774.1,19145.03,257629.07
+2024-01,CLN-006,CareBridge Saket Specialty Clinic,Delhi,36,229264.81,13556.72,215708.09
+2024-01,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,33,219233.88,11828.83,207405.05
+2024-01,CLN-011,CareBridge Anna Nagar Care,Chennai,31,193970.79,7523.34,186447.45
+2024-01,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,27,162256.03,10442.63,151813.4
+2024-01,CLN-009,CareBridge Baner Family Clinic,Pune,30,161052.26,11667.39,149384.87
+2024-01,CLN-010,CareBridge Kothrud Wellness Hub,Pune,22,149723.14,5469.42,144253.72
+2024-01,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,14,84803.08,3737.68,81065.4

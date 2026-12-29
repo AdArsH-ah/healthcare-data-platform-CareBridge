@@ -1,0 +1,5 @@
+reconciliation_status,bill_count,total_billed_net,total_collected,net_balance_due
+Paid,3883,23362056.28,23362056.28,0.0
+Unpaid,1324,8061247.02,0.0,8061247.02
+Partially Paid,748,4450061.1,2558462.56,1891598.54
+Overpaid,245,1505685.78,1590631.42,-84945.64

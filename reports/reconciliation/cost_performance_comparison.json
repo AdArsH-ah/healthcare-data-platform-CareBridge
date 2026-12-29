@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-29T03:42:24.041973+00:00",
+  "note": "Measured local execution timings + modeled Azure compute cost estimate (illustrative only).",
+  "full_reload": {
+    "rows_processed": 44910,
+    "duration_seconds": 2.2166,
+    "modeled_compute_usd_per_run": 0.083084
+  },
+  "incremental_load": {
+    "rows_processed": 1,
+    "duration_seconds": 0.1256,
+    "modeled_compute_usd_per_run": 2e-06
+  },
+  "row_reduction_pct": 100.0,
+  "measured_speedup_x": 17.64
+}

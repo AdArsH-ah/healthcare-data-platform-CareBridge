@@ -1,0 +1,13 @@
+clinic_id,clinic_name,city,region,total_appointments,completion_rate_pct,total_visits,unique_patients,total_bills,gross_revenue,net_revenue,avg_revenue_per_visit
+CLN-001,CareBridge Central Hospital,Mumbai,West,2353,74.67,1600,1336,881,5587631.03,5228725.1,3267.95
+CLN-003,CareBridge Indiranagar Clinic,Bengaluru,South,1961,75.22,1361,1169,740,4860057.0,4558590.58,3349.44
+CLN-002,CareBridge Andheri Diagnostics,Mumbai,West,1758,74.12,1179,1020,684,4446462.57,4173067.74,3539.5
+CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,South,1628,76.23,1134,996,640,4114553.8,3866780.68,3409.86
+CLN-005,CareBridge Connaught Care Centre,Delhi,North,1653,73.56,1118,997,632,4016120.01,3751545.4,3355.59
+CLN-007,CareBridge Jubilee Hills Health,Hyderabad,South,1487,72.29,985,870,530,3505575.36,3285077.41,3335.1
+CLN-006,CareBridge Saket Specialty Clinic,Delhi,North,1359,73.95,914,836,483,3022524.85,2824060.88,3089.78
+CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,South,1195,71.88,760,700,427,2900304.44,2738464.6,3603.24
+CLN-009,CareBridge Baner Family Clinic,Pune,West,956,73.54,653,610,362,2192696.88,2052459.39,3143.12
+CLN-010,CareBridge Kothrud Wellness Hub,Pune,West,806,76.18,572,529,316,2043009.67,1930605.12,3375.18
+CLN-011,CareBridge Anna Nagar Care,Chennai,South,870,74.25,596,558,325,1969188.7,1863863.83,3127.29
+CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,East,475,76.42,328,315,180,1177387.83,1105809.45,3371.37

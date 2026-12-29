@@ -1,0 +1,13 @@
+clinic_id,clinic_name,city,total_appointments,completed_count,cancelled_count,no_show_count,completion_rate_pct,cancellation_rate_pct,no_show_rate_pct
+CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,475,363.0,65.0,47.0,76.42,13.68,9.89
+CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,1628,1241.0,199.0,188.0,76.23,12.22,11.55
+CLN-010,CareBridge Kothrud Wellness Hub,Pune,806,614.0,105.0,87.0,76.18,13.03,10.79
+CLN-003,CareBridge Indiranagar Clinic,Bengaluru,1961,1475.0,270.0,215.0,75.22,13.77,10.96
+CLN-001,CareBridge Central Hospital,Mumbai,2353,1757.0,335.0,261.0,74.67,14.24,11.09
+CLN-011,CareBridge Anna Nagar Care,Chennai,870,646.0,130.0,94.0,74.25,14.94,10.8
+CLN-002,CareBridge Andheri Diagnostics,Mumbai,1758,1303.0,265.0,190.0,74.12,15.07,10.81
+CLN-006,CareBridge Saket Specialty Clinic,Delhi,1359,1005.0,198.0,156.0,73.95,14.57,11.48
+CLN-005,CareBridge Connaught Care Centre,Delhi,1653,1216.0,251.0,186.0,73.56,15.18,11.25
+CLN-009,CareBridge Baner Family Clinic,Pune,956,703.0,146.0,107.0,73.54,15.27,11.19
+CLN-007,CareBridge Jubilee Hills Health,Hyderabad,1487,1075.0,232.0,180.0,72.29,15.6,12.1
+CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,1195,859.0,185.0,151.0,71.88,15.48,12.64

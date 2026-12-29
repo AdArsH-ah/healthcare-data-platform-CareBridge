@@ -1,0 +1,91 @@
+{
+  "run_id": "RUN-20261229032556-afd2f",
+  "evaluated_at_utc": "2026-12-29T03:25:57.157965+00:00",
+  "gate_status": "PASS",
+  "gold_publication_allowed": true,
+  "failed_entities": [],
+  "checks": [
+    {
+      "entity": "clinics",
+      "bronze_source_rows": 12,
+      "silver_accepted_rows": 12,
+      "quarantined_rows": 0,
+      "deduplicated_rows": 0,
+      "accounted_total": 12,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    },
+    {
+      "entity": "patients",
+      "bronze_source_rows": 4548,
+      "silver_accepted_rows": 4500,
+      "quarantined_rows": 3,
+      "deduplicated_rows": 45,
+      "accounted_total": 4548,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    },
+    {
+      "entity": "appointments",
+      "bronze_source_rows": 16885,
+      "silver_accepted_rows": 16501,
+      "quarantined_rows": 4,
+      "deduplicated_rows": 380,
+      "accounted_total": 16885,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    },
+    {
+      "entity": "visits",
+      "bronze_source_rows": 11313,
+      "silver_accepted_rows": 11200,
+      "quarantined_rows": 3,
+      "deduplicated_rows": 110,
+      "accounted_total": 11313,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    },
+    {
+      "entity": "billing",
+      "bronze_source_rows": 6293,
+      "silver_accepted_rows": 6200,
+      "quarantined_rows": 3,
+      "deduplicated_rows": 90,
+      "accounted_total": 6293,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "amount_column": "net_amount",
+      "bronze_raw_total": 37939576.99,
+      "expected_dedup_valid_total": 37379250.18,
+      "silver_target_total": 37379250.18,
+      "financial_variance": -0.0,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    },
+    {
+      "entity": "payments",
+      "bronze_source_rows": 5598,
+      "silver_accepted_rows": 5521,
+      "quarantined_rows": 2,
+      "deduplicated_rows": 75,
+      "accounted_total": 5598,
+      "count_variance": 0,
+      "count_check_pass": true,
+      "amount_column": "payment_amount",
+      "bronze_raw_total": 31027162.31,
+      "expected_dedup_valid_total": 30620807.78,
+      "silver_target_total": 30620807.78,
+      "financial_variance": 0.0,
+      "financial_check_pass": true,
+      "overall_status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+appointment_date,clinic_id,clinic_name,city,booking_channel,total_appointments
+2025-03-30,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,4
+2025-03-30,CLN-001,CareBridge Central Hospital,Mumbai,Web,3
+2025-03-30,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,3
+2025-03-30,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,2
+2025-03-30,CLN-009,CareBridge Baner Family Clinic,Pune,Web,2
+2025-03-30,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-30,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-30,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-30,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-30,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-30,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,1
+2025-03-30,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-30,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-30,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-30,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Walk-In,1
+2025-03-30,CLN-005,CareBridge Connaught Care Centre,Delhi,Partner Portal,1
+2025-03-30,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-30,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-30,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-30,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-30,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-30,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-30,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-30,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-30,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,1
+2025-03-29,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,4
+2025-03-29,CLN-001,CareBridge Central Hospital,Mumbai,Web,3
+2025-03-29,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Partner Portal,2
+2025-03-29,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,2
+2025-03-29,CLN-009,CareBridge Baner Family Clinic,Pune,Web,2
+2025-03-29,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Web,2
+2025-03-29,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,2
+2025-03-29,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,2
+2025-03-29,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,1
+2025-03-29,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-29,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-29,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-29,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-29,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-29,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-29,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-29,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-29,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-29,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-29,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-29,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-29,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-28,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,5
+2025-03-28,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,3
+2025-03-28,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,3
+2025-03-28,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,2
+2025-03-28,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-28,CLN-011,CareBridge Anna Nagar Care,Chennai,Call Centre,1
+2025-03-28,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-28,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-28,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-28,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-28,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-28,CLN-011,CareBridge Anna Nagar Care,Chennai,Mobile App,1
+2025-03-28,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-28,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-28,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Walk-In,1
+2025-03-28,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-28,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-28,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-28,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-27,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,4
+2025-03-27,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,4
+2025-03-27,CLN-001,CareBridge Central Hospital,Mumbai,Web,3
+2025-03-27,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,2
+2025-03-27,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,2
+2025-03-27,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,2
+2025-03-27,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-27,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-27,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-27,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-27,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-27,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-27,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-27,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-27,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-27,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Web,1
+2025-03-27,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-27,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-27,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-27,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-27,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-27,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-27,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-27,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-26,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,4
+2025-03-26,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,3
+2025-03-26,CLN-009,CareBridge Baner Family Clinic,Pune,Walk-In,3
+2025-03-26,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,3
+2025-03-26,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,3
+2025-03-26,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,2
+2025-03-26,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-26,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,2
+2025-03-26,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-26,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-26,CLN-009,CareBridge Baner Family Clinic,Pune,Partner Portal,1
+2025-03-26,CLN-001,CareBridge Central Hospital,Mumbai,Web,1
+2025-03-26,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,1
+2025-03-26,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-26,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-26,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-26,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-26,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Walk-In,1
+2025-03-26,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-26,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-26,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-26,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Partner Portal,1
+2025-03-26,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-26,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-26,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-26,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-25,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,3
+2025-03-25,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,3
+2025-03-25,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,2
+2025-03-25,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,2
+2025-03-25,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,2
+2025-03-25,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-25,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,2
+2025-03-25,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,2
+2025-03-25,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,2
+2025-03-25,CLN-009,CareBridge Baner Family Clinic,Pune,Web,2
+2025-03-25,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,2
+2025-03-25,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,2
+2025-03-25,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-25,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-25,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-25,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-25,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Mobile App,1
+2025-03-25,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-25,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-25,CLN-001,CareBridge Central Hospital,Mumbai,Web,1
+2025-03-25,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-25,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-25,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-25,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,1
+2025-03-25,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-25,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-25,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-25,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-25,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Walk-In,1
+2025-03-25,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-25,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-25,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Partner Portal,1
+2025-03-25,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-25,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-25,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-25,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-24,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,3
+2025-03-24,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,3
+2025-03-24,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,3
+2025-03-24,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,2
+2025-03-24,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,2
+2025-03-24,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,2
+2025-03-24,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,2
+2025-03-24,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,2
+2025-03-24,CLN-001,CareBridge Central Hospital,Mumbai,Web,2
+2025-03-24,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,2
+2025-03-24,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Mobile App,1
+2025-03-24,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-24,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Partner Portal,1
+2025-03-24,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-24,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-24,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-24,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-24,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Partner Portal,1
+2025-03-24,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-24,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-24,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-24,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-24,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,1
+2025-03-24,CLN-009,CareBridge Baner Family Clinic,Pune,Walk-In,1
+2025-03-24,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-24,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Partner Portal,1
+2025-03-24,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-24,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-24,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-24,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-24,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-24,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-24,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-23,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,4
+2025-03-23,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,3
+2025-03-23,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,3
+2025-03-23,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,3
+2025-03-23,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,2
+2025-03-23,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,2
+2025-03-23,CLN-001,CareBridge Central Hospital,Mumbai,Web,2
+2025-03-23,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Partner Portal,2
+2025-03-23,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,2
+2025-03-23,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,2
+2025-03-23,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,2
+2025-03-23,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-23,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,1
+2025-03-23,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-23,CLN-001,CareBridge Central Hospital,Mumbai,Partner Portal,1
+2025-03-23,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Walk-In,1
+2025-03-23,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Partner Portal,1
+2025-03-23,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-23,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-23,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-23,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-23,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-23,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-23,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Walk-In,1
+2025-03-23,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-23,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-23,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-23,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-23,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-23,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-22,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,3
+2025-03-22,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,2
+2025-03-22,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,2
+2025-03-22,CLN-001,CareBridge Central Hospital,Mumbai,Web,2
+2025-03-22,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-22,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-22,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,1
+2025-03-22,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-22,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-22,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Partner Portal,1
+2025-03-22,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-22,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-22,CLN-011,CareBridge Anna Nagar Care,Chennai,Call Centre,1
+2025-03-22,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-22,CLN-009,CareBridge Baner Family Clinic,Pune,Walk-In,1
+2025-03-22,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-22,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-22,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-22,CLN-011,CareBridge Anna Nagar Care,Chennai,Partner Portal,1
+2025-03-22,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-22,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,1
+2025-03-22,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-22,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Partner Portal,1
+2025-03-21,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,3
+2025-03-21,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,3
+2025-03-21,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,3
+2025-03-21,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Web,2
+2025-03-21,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,2
+2025-03-21,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,2
+2025-03-21,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-21,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,2
+2025-03-21,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Mobile App,2
+2025-03-21,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-21,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-21,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-21,CLN-001,CareBridge Central Hospital,Mumbai,Web,1
+2025-03-21,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-21,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-21,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-21,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-21,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-21,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-21,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,1
+2025-03-21,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Partner Portal,1
+2025-03-21,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-21,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-21,CLN-011,CareBridge Anna Nagar Care,Chennai,Call Centre,1
+2025-03-21,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Partner Portal,1
+2025-03-21,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-21,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-21,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-21,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-21,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-21,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-21,CLN-009,CareBridge Baner Family Clinic,Pune,Walk-In,1
+2025-03-21,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Walk-In,1
+2025-03-20,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,3
+2025-03-20,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,2
+2025-03-20,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,2
+2025-03-20,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,2
+2025-03-20,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,2
+2025-03-20,CLN-005,CareBridge Connaught Care Centre,Delhi,Partner Portal,2
+2025-03-20,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,2
+2025-03-20,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,2
+2025-03-20,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-20,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-20,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-20,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-20,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Partner Portal,1
+2025-03-20,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Partner Portal,1
+2025-03-20,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-20,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-20,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-20,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-20,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-20,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-20,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-20,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-19,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,3
+2025-03-19,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,2
+2025-03-19,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,2
+2025-03-19,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,2
+2025-03-19,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-19,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,2
+2025-03-19,CLN-001,CareBridge Central Hospital,Mumbai,Web,2
+2025-03-19,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-19,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-19,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-19,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-19,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-19,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-19,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-19,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-19,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-19,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,1
+2025-03-19,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-19,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-19,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-19,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-19,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-19,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-19,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-19,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-19,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-19,CLN-011,CareBridge Anna Nagar Care,Chennai,Partner Portal,1
+2025-03-19,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-19,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-19,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-19,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-18,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,3
+2025-03-18,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,2
+2025-03-18,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,2
+2025-03-18,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,2
+2025-03-18,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,2
+2025-03-18,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,2
+2025-03-18,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,2
+2025-03-18,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,2
+2025-03-18,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,2
+2025-03-18,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,2
+2025-03-18,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,2
+2025-03-18,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-18,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,1
+2025-03-18,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-18,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-18,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-18,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-18,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-18,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-18,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Partner Portal,1
+2025-03-18,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,1
+2025-03-18,CLN-009,CareBridge Baner Family Clinic,Pune,Partner Portal,1
+2025-03-18,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,1
+2025-03-18,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,1
+2025-03-18,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-18,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-18,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-17,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,4
+2025-03-17,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,3
+2025-03-17,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,3
+2025-03-17,CLN-001,CareBridge Central Hospital,Mumbai,Web,3
+2025-03-17,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,3
+2025-03-17,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,2
+2025-03-17,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,2
+2025-03-17,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,2
+2025-03-17,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,2
+2025-03-17,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,2
+2025-03-17,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-17,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-17,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-17,CLN-011,CareBridge Anna Nagar Care,Chennai,Mobile App,1
+2025-03-17,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-17,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,1
+2025-03-17,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-17,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-17,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Partner Portal,1
+2025-03-17,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-17,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-17,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Call Centre,1
+2025-03-17,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,1
+2025-03-17,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Web,1
+2025-03-17,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-17,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-17,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-17,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,1
+2025-03-17,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-17,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-16,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,2
+2025-03-16,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,2
+2025-03-16,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,2
+2025-03-16,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-16,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,2
+2025-03-16,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,2
+2025-03-16,CLN-011,CareBridge Anna Nagar Care,Chennai,Web,2
+2025-03-16,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Call Centre,1
+2025-03-16,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-16,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,1
+2025-03-16,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-16,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-16,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Partner Portal,1
+2025-03-16,CLN-001,CareBridge Central Hospital,Mumbai,Web,1
+2025-03-16,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Partner Portal,1
+2025-03-16,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-16,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-16,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-16,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-16,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-16,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-16,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-16,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Call Centre,1
+2025-03-16,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Walk-In,1
+2025-03-16,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Call Centre,1
+2025-03-16,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Mobile App,1
+2025-03-15,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,3
+2025-03-15,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,2
+2025-03-15,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,2
+2025-03-15,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,2
+2025-03-15,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,2
+2025-03-15,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,1
+2025-03-15,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,1
+2025-03-15,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Walk-In,1
+2025-03-15,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Walk-In,1
+2025-03-15,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,1
+2025-03-15,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,1
+2025-03-15,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-15,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-15,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Walk-In,1
+2025-03-15,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-15,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,1
+2025-03-15,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-15,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,1
+2025-03-15,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,1
+2025-03-15,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-14,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,3
+2025-03-14,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,2
+2025-03-14,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,2
+2025-03-14,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-14,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,2
+2025-03-14,CLN-011,CareBridge Anna Nagar Care,Chennai,Mobile App,2
+2025-03-14,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,2
+2025-03-14,CLN-011,CareBridge Anna Nagar Care,Chennai,Call Centre,2
+2025-03-14,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-14,CLN-005,CareBridge Connaught Care Centre,Delhi,Partner Portal,1
+2025-03-14,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-14,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-14,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Partner Portal,1
+2025-03-14,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Web,1
+2025-03-14,CLN-009,CareBridge Baner Family Clinic,Pune,Call Centre,1
+2025-03-14,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-14,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-14,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,1
+2025-03-14,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,1
+2025-03-14,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Call Centre,1
+2025-03-14,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,1
+2025-03-14,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,1
+2025-03-14,CLN-001,CareBridge Central Hospital,Mumbai,Web,1
+2025-03-14,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Partner Portal,1
+2025-03-14,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-14,CLN-011,CareBridge Anna Nagar Care,Chennai,Walk-In,1
+2025-03-13,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,6
+2025-03-13,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,3
+2025-03-13,CLN-010,CareBridge Kothrud Wellness Hub,Pune,Mobile App,3
+2025-03-13,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Web,2
+2025-03-13,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Walk-In,2
+2025-03-13,CLN-011,CareBridge Anna Nagar Care,Chennai,Partner Portal,2
+2025-03-13,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,2
+2025-03-13,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,2
+2025-03-13,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Web,2
+2025-03-13,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Partner Portal,2
+2025-03-13,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Web,1
+2025-03-13,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-13,CLN-001,CareBridge Central Hospital,Mumbai,Partner Portal,1
+2025-03-13,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Walk-In,1
+2025-03-13,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Mobile App,1
+2025-03-13,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Walk-In,1
+2025-03-13,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-13,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Call Centre,1
+2025-03-13,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,1
+2025-03-13,CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,Call Centre,1
+2025-03-13,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-13,CLN-009,CareBridge Baner Family Clinic,Pune,Web,1
+2025-03-13,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-13,CLN-005,CareBridge Connaught Care Centre,Delhi,Partner Portal,1
+2025-03-13,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,1
+2025-03-12,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Web,4
+2025-03-12,CLN-003,CareBridge Indiranagar Clinic,Bengaluru,Mobile App,3
+2025-03-12,CLN-005,CareBridge Connaught Care Centre,Delhi,Partner Portal,3
+2025-03-12,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Walk-In,2
+2025-03-12,CLN-005,CareBridge Connaught Care Centre,Delhi,Mobile App,2
+2025-03-12,CLN-002,CareBridge Andheri Diagnostics,Mumbai,Web,2
+2025-03-12,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Web,2
+2025-03-12,CLN-005,CareBridge Connaught Care Centre,Delhi,Walk-In,2
+2025-03-12,CLN-011,CareBridge Anna Nagar Care,Chennai,Call Centre,2
+2025-03-12,CLN-001,CareBridge Central Hospital,Mumbai,Walk-In,1
+2025-03-12,CLN-001,CareBridge Central Hospital,Mumbai,Partner Portal,1
+2025-03-12,CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,Mobile App,1
+2025-03-12,CLN-009,CareBridge Baner Family Clinic,Pune,Mobile App,1
+2025-03-12,CLN-001,CareBridge Central Hospital,Mumbai,Call Centre,1
+2025-03-12,CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,Web,1
+2025-03-12,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Partner Portal,1
+2025-03-12,CLN-005,CareBridge Connaught Care Centre,Delhi,Call Centre,1
+2025-03-12,CLN-006,CareBridge Saket Specialty Clinic,Delhi,Mobile App,1
+2025-03-12,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Mobile App,1
+2025-03-12,CLN-007,CareBridge Jubilee Hills Health,Hyderabad,Call Centre,1
+2025-03-12,CLN-005,CareBridge Connaught Care Centre,Delhi,Web,1
+2025-03-11,CLN-001,CareBridge Central Hospital,Mumbai,Mobile App,4

@@ -1,0 +1,68 @@
+{
+  "run_id": "RUN-20261229034221-ec115",
+  "generated_at_utc": "2026-12-29T03:42:24.584794+00:00",
+  "kpi_name": "total_net_revenue",
+  "lineage_chain": [
+    {
+      "layer": "LANDING",
+      "artifact": "data/landing/billing/",
+      "source_files": [
+        "billing.csv",
+        "billing_correction_batch.csv"
+      ],
+      "sha256_checksums": [
+        "27455c996355683a240f4899d4c7ba5f0c6a7d26338f5168d2d93190fbe62b51",
+        "389c8ea25f9481bb19d2f27b7f78adefd52b84cf1cf8ef7991aa7e326d71900d"
+      ]
+    },
+    {
+      "layer": "BRONZE",
+      "artifact": "data/bronze/billing",
+      "row_count": 6294,
+      "batch_ids": [
+        "BATCH-BILLING-3a0ea488",
+        "BATCH-BILLING-e3e5ca13"
+      ]
+    },
+    {
+      "layer": "SILVER",
+      "artifact": "data/silver/billing",
+      "row_count": 6200,
+      "net_revenue_sum": 37379050.18,
+      "dedup_rule": "Latest updated_at per bill_id"
+    },
+    {
+      "layer": "GOLD",
+      "artifact": "data/gold/revenue_analytics",
+      "row_count": 527,
+      "net_revenue_sum": 37379050.18,
+      "variance_gold_vs_silver": 0.0
+    },
+    {
+      "layer": "SERVING",
+      "artifact": "data/gold/carebridge.duckdb -> gold_revenue_analytics"
+    },
+    {
+      "layer": "DASHBOARD",
+      "artifact": "app/dashboard.py -> Executive Overview & Revenue Analytics"
+    }
+  ],
+  "sample_record_trace_BILL_000001": {
+    "bill_id": "BILL-000001",
+    "visit_id": "VST-003533",
+    "bill_date": "2025-01-10",
+    "gross_amount": 1000.0,
+    "discount_amount": 200.0,
+    "net_amount": 800.0,
+    "bill_status": "Adjusted",
+    "updated_at": "2025-04-05 15:00:00",
+    "_batch_id": "BATCH-BILLING-e3e5ca13",
+    "_source_name": NaN,
+    "_source_file": "billing_correction_batch.csv",
+    "_file_checksum": NaN,
+    "_ingested_at_utc": NaN,
+    "_dq_warning_reasons": "LATE_ARRIVING_OVER_7D",
+    "bill_month": "2025-01"
+  },
+  "lineage_consistent": true
+}
