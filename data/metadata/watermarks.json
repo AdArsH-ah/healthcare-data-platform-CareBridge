@@ -1,0 +1,47 @@
+{
+  "appointments": {
+    "last_batch_id": "BATCH-APPOINTMENTS-c69abc65",
+    "previous_watermark": null,
+    "rows_committed": 16885,
+    "source_name": "appointments",
+    "updated_at_utc": "2026-12-29T03:42:22.012049+00:00",
+    "watermark_column": "updated_at",
+    "watermark_value": "2025-04-04 09:00:00"
+  },
+  "billing": {
+    "last_batch_id": "BATCH-BILLING-e3e5ca13",
+    "previous_watermark": "2025-04-01 13:43:00",
+    "rows_committed": 1,
+    "source_name": "billing",
+    "updated_at_utc": "2026-12-29T03:42:23.926546+00:00",
+    "watermark_column": "updated_at",
+    "watermark_value": "2025-04-05 15:00:00"
+  },
+  "cdc_changes": {
+    "last_batch_id": "BATCH-CDC_CHANGES-8bf9722b",
+    "previous_watermark": null,
+    "rows_committed": 261,
+    "source_name": "cdc_changes",
+    "updated_at_utc": "2026-12-29T03:42:22.123703+00:00",
+    "watermark_column": "event_timestamp",
+    "watermark_value": "2025-02-20 17:00:00"
+  },
+  "patients": {
+    "last_batch_id": "BATCH-PATIENTS-3504a9f5",
+    "previous_watermark": null,
+    "rows_committed": 4548,
+    "source_name": "patients",
+    "updated_at_utc": "2026-12-29T03:42:21.949363+00:00",
+    "watermark_column": "updated_at",
+    "watermark_value": "2025-03-14 02:08:00"
+  },
+  "payments": {
+    "last_batch_id": "BATCH-PAYMENTS-aac6037f",
+    "previous_watermark": null,
+    "rows_committed": 5598,
+    "source_name": "payments",
+    "updated_at_utc": "2026-12-29T03:42:22.112766+00:00",
+    "watermark_column": "payment_datetime",
+    "watermark_value": "2025-04-11 09:00:00"
+  }
+}

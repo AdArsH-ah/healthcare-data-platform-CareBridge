@@ -1,0 +1,43 @@
+{
+  "datasets": [
+    {
+      "name": "ds_adls_source_config",
+      "type": "Json",
+      "linkedServiceName": "ls_adls_gen2_carebridge",
+      "typeProperties": {
+        "location": {
+          "type": "AzureBlobFSLocation",
+          "fileSystem": "carebridge-lakehouse",
+          "folderPath": "metadata",
+          "fileName": "source_config.json"
+        }
+      }
+    },
+    {
+      "name": "ds_adls_landing_parameterized",
+      "type": "DelimitedText",
+      "linkedServiceName": "ls_adls_gen2_carebridge",
+      "parameters": {
+        "source_name": {"type": "string"},
+        "load_date": {"type": "string"}
+      },
+      "typeProperties": {
+        "location": {
+          "type": "AzureBlobFSLocation",
+          "fileSystem": "carebridge-lakehouse",
+          "folderPath": {"value": "landing/@{dataset().source_name}/@{dataset().load_date}", "type": "Expression"}
+        },
+        "firstRowAsHeader": true
+      }
+    },
+    {
+      "name": "ds_azuresql_control",
+      "type": "AzureSqlTable",
+      "linkedServiceName": "ls_azuresql_analytics",
+      "typeProperties": {
+        "schema": "ctl",
+        "table": "watermarks"
+      }
+    }
+  ]
+}
