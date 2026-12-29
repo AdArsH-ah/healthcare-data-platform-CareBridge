@@ -1,0 +1,35 @@
+{
+  "linkedServices": [
+    {
+      "name": "ls_adls_gen2_carebridge",
+      "type": "AzureBlobFS",
+      "typeProperties": {
+        "url": "https://stcarebridgedev001.dfs.core.windows.net",
+        "authentication": "ManagedIdentity"
+      }
+    },
+    {
+      "name": "ls_azuresql_analytics",
+      "type": "AzureSqlDatabase",
+      "typeProperties": {
+        "connectionString": "Server=tcp:sql-carebridge-dev-001.database.windows.net,1433;Database=sqldb-carebridge-analytics;Authentication=Active Directory Managed Identity;"
+      }
+    },
+    {
+      "name": "ls_keyvault_carebridge",
+      "type": "AzureKeyVault",
+      "typeProperties": {
+        "baseUrl": "https://kv-carebridge-dev-001.vault.azure.net/"
+      }
+    },
+    {
+      "name": "ls_databricks_carebridge",
+      "type": "AzureDatabricks",
+      "typeProperties": {
+        "domain": "https://adb-0000000000000000.0.azuredatabricks.net",
+        "authentication": "MSI",
+        "existingClusterId": "<SET-AT-DEPLOYMENT>"
+      }
+    }
+  ]
+}

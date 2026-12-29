@@ -1,0 +1,83 @@
+{
+  "name": "pl_carebridge_metadata_driven_ingestion",
+  "properties": {
+    "description": "Reusable parameterized ADF pipeline ingesting CareBridge datasets from operational sources to ADLS Gen2 Landing/Bronze based on source_config.json (Azure Deployment Blueprint - simulated locally in ingestion/batch_ingestion.py).",
+    "parameters": {
+      "env": {"type": "string", "defaultValue": "dev"},
+      "config_path": {"type": "string", "defaultValue": "metadata/source_config.json"},
+      "run_date": {"type": "string", "defaultValue": "@utcnow()"}
+    },
+    "activities": [
+      {
+        "name": "LookupSourceConfig",
+        "type": "Lookup",
+        "typeProperties": {
+          "source": {"type": "JsonSource"},
+          "dataset": {"referenceName": "ds_adls_source_config", "type": "DatasetReference"},
+          "firstRowOnly": false
+        }
+      },
+      {
+        "name": "ForEachConfiguredSource",
+        "type": "ForEach",
+        "dependsOn": [{"activity": "LookupSourceConfig", "dependencyConditions": ["Succeeded"]}],
+        "typeProperties": {
+          "isSequential": false,
+          "batchCount": 4,
+          "items": {"value": "@activity('LookupSourceConfig').output.value", "type": "Expression"},
+          "activities": [
+            {
+              "name": "LookupLastWatermark",
+              "type": "Lookup",
+              "typeProperties": {
+                "source": {
+                  "type": "AzureSqlSource",
+                  "sqlReaderQuery": "SELECT COALESCE(watermark_value, '1900-01-01 00:00:00') AS wm FROM ctl.watermarks WHERE source_name = '@{item().source_name}'"
+                },
+                "dataset": {"referenceName": "ds_azuresql_control", "type": "DatasetReference"}
+              }
+            },
+            {
+              "name": "CopySourceToLanding",
+              "type": "Copy",
+              "dependsOn": [{"activity": "LookupLastWatermark", "dependencyConditions": ["Succeeded"]}],
+              "policy": {"timeout": "0.01:00:00", "retry": 3, "retryIntervalInSeconds": 30},
+              "typeProperties": {
+                "source": {"type": "DelimitedTextSource"},
+                "sink": {"type": "ParquetSink"},
+                "enableStaging": false
+              }
+            },
+            {
+              "name": "CommitWatermarkAfterSuccess",
+              "type": "SqlServerStoredProcedure",
+              "dependsOn": [{"activity": "CopySourceToLanding", "dependencyConditions": ["Succeeded"]}],
+              "typeProperties": {
+                "storedProcedureName": "ctl.usp_advance_watermark",
+                "storedProcedureParameters": {
+                  "source_name": {"value": "@item().source_name", "type": "String"},
+                  "pipeline_run_id": {"value": "@pipeline().RunId", "type": "String"}
+                }
+              }
+            },
+            {
+              "name": "LogIngestionFailure",
+              "type": "WebActivity",
+              "dependsOn": [{"activity": "CopySourceToLanding", "dependencyConditions": ["Failed"]}],
+              "typeProperties": {
+                "method": "POST",
+                "url": "@linkedService().monitorWebhookUrl",
+                "body": {
+                  "severity": "SEV1",
+                  "source": "@item().source_name",
+                  "run_id": "@pipeline().RunId",
+                  "note": "Watermark NOT advanced because copy failed."
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

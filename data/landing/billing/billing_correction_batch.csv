@@ -1,0 +1,2 @@
+bill_id,visit_id,bill_date,gross_amount,discount_amount,net_amount,bill_status,updated_at
+BILL-000001,VST-003533,2025-01-10,1000.0,200.0,800.0,Adjusted,2025-04-05 15:00:00
