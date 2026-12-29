@@ -1,0 +1,13 @@
+clinic_id,clinic_name,city,region,active_flag
+CLN-001,CareBridge Central Hospital,Mumbai,West,True
+CLN-002,CareBridge Andheri Diagnostics,Mumbai,West,True
+CLN-003,CareBridge Indiranagar Clinic,Bengaluru,South,True
+CLN-004,CareBridge Whitefield Medical Hub,Bengaluru,South,True
+CLN-005,CareBridge Connaught Care Centre,Delhi,North,True
+CLN-006,CareBridge Saket Specialty Clinic,Delhi,North,True
+CLN-007,CareBridge Jubilee Hills Health,Hyderabad,South,True
+CLN-008,CareBridge Gachibowli Diagnostics,Hyderabad,South,True
+CLN-009,CareBridge Baner Family Clinic,Pune,West,True
+CLN-010,CareBridge Kothrud Wellness Hub,Pune,West,True
+CLN-011,CareBridge Anna Nagar Care,Chennai,South,True
+CLN-012,CareBridge Salt Lake Polyclinic,Kolkata,East,False

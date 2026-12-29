@@ -1,0 +1,3924 @@
+{
+  "run_id": "RUN-20261229034221-ec115",
+  "processed_at_utc": "2026-12-29T03:42:23.391464+00:00",
+  "total_events": 261,
+  "applied_insert": 26,
+  "applied_update": 190,
+  "applied_delete_tombstone": 16,
+  "no_change": 0,
+  "skipped_duplicate": 25,
+  "skipped_out_of_order": 4,
+  "unsupported": 0,
+  "event_audit": [
+    {
+      "entity": "patient",
+      "business_key": "PAT-00001",
+      "operation": "UPDATE",
+      "source_sequence": 2001,
+      "event_timestamp": "2024-06-15 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00001",
+        "full_name": "Vihaan Kapoor",
+        "date_of_birth": "1978-06-30",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00001",
+      "operation": "UPDATE",
+      "source_sequence": 2005,
+      "event_timestamp": "2024-11-20 14:30:00",
+      "payload": {
+        "patient_id": "PAT-00001",
+        "full_name": "Vihaan Kapoor",
+        "date_of_birth": "1978-06-30",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00001",
+      "operation": "UPDATE",
+      "source_sequence": 2005,
+      "event_timestamp": "2024-11-20 14:30:00",
+      "payload": {
+        "patient_id": "PAT-00001",
+        "full_name": "Vihaan Kapoor",
+        "date_of_birth": "1978-06-30",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00001",
+      "operation": "UPDATE",
+      "source_sequence": 2003,
+      "event_timestamp": "2024-09-01 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00001",
+        "full_name": "Vihaan Kapoor",
+        "date_of_birth": "1978-06-30",
+        "city": "StaleCity-Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_OUT_OF_ORDER"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09901",
+      "operation": "INSERT",
+      "source_sequence": 3001,
+      "event_timestamp": "2025-01-05 09:00:00",
+      "payload": {
+        "patient_id": "PAT-09901",
+        "full_name": "Raghavendra Rao",
+        "date_of_birth": "1988-04-12",
+        "city": "Pune",
+        "registration_date": "2025-01-05",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09901",
+      "operation": "UPDATE",
+      "source_sequence": 3002,
+      "event_timestamp": "2025-02-10 11:30:00",
+      "payload": {
+        "patient_id": "PAT-09901",
+        "full_name": "Raghavendra Rao",
+        "date_of_birth": "1988-04-12",
+        "city": "Mumbai",
+        "registration_date": "2025-01-05",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00015",
+      "operation": "DELETE",
+      "source_sequence": 4001,
+      "event_timestamp": "2025-02-20 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00015",
+        "reason": "Patient requested deactivation / synthetic GDPR erasure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "clinic",
+      "business_key": "CLN-012",
+      "operation": "UPDATE",
+      "source_sequence": 5001,
+      "event_timestamp": "2025-01-15 08:00:00",
+      "payload": {
+        "clinic_id": "CLN-012",
+        "clinic_name": "CareBridge Salt Lake Polyclinic",
+        "city": "Kolkata",
+        "region": "East",
+        "active_flag": true
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00031",
+      "operation": "DELETE",
+      "source_sequence": 8150,
+      "event_timestamp": "2025-02-11 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00031",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00791",
+      "operation": "UPDATE",
+      "source_sequence": 7290,
+      "event_timestamp": "2024-08-05 18:00:00",
+      "payload": {
+        "patient_id": "PAT-00791",
+        "full_name": "Diya Agarwal",
+        "date_of_birth": "1994-03-10",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03135",
+      "operation": "UPDATE",
+      "source_sequence": 7690,
+      "event_timestamp": "2024-09-14 10:00:00",
+      "payload": {
+        "patient_id": "PAT-03135",
+        "full_name": "Suresh Patel",
+        "date_of_birth": "1956-03-27",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01767",
+      "operation": "UPDATE",
+      "source_sequence": 7640,
+      "event_timestamp": "2024-08-26 12:00:00",
+      "payload": {
+        "patient_id": "PAT-01767",
+        "full_name": "Karan Kapoor",
+        "date_of_birth": "1946-01-18",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01794",
+      "operation": "UPDATE",
+      "source_sequence": 6880,
+      "event_timestamp": "2024-07-22 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01794",
+        "full_name": "Kabir Menon",
+        "date_of_birth": "1987-01-19",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00288",
+      "operation": "UPDATE",
+      "source_sequence": 6910,
+      "event_timestamp": "2024-07-30 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00288",
+        "full_name": "Nikhil Sharma",
+        "date_of_birth": "2004-07-10",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00611",
+      "operation": "UPDATE",
+      "source_sequence": 6500,
+      "event_timestamp": "2024-09-06 12:00:00",
+      "payload": {
+        "patient_id": "PAT-00611",
+        "full_name": "Deepak Desai",
+        "date_of_birth": "1945-02-16",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02039",
+      "operation": "UPDATE",
+      "source_sequence": 7610,
+      "event_timestamp": "2024-10-25 16:00:00",
+      "payload": {
+        "patient_id": "PAT-02039",
+        "full_name": "Aisha Mehta",
+        "date_of_birth": "1967-06-10",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01888",
+      "operation": "UPDATE",
+      "source_sequence": 7620,
+      "event_timestamp": "2024-11-12 19:00:00",
+      "payload": {
+        "patient_id": "PAT-01888",
+        "full_name": "Kavya Kapoor",
+        "date_of_birth": "1959-10-08",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00022",
+      "operation": "DELETE",
+      "source_sequence": 8060,
+      "event_timestamp": "2025-02-02 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00022",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00536",
+      "operation": "UPDATE",
+      "source_sequence": 7540,
+      "event_timestamp": "2024-12-12 12:00:00",
+      "payload": {
+        "patient_id": "PAT-00536",
+        "full_name": "Aditya Iyer",
+        "date_of_birth": "1970-08-02",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01839",
+      "operation": "UPDATE",
+      "source_sequence": 6180,
+      "event_timestamp": "2025-02-04 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01839",
+        "full_name": "Meera Agarwal",
+        "date_of_birth": "2004-03-08",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00030",
+      "operation": "DELETE",
+      "source_sequence": 8140,
+      "event_timestamp": "2025-02-10 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00030",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01888",
+      "operation": "UPDATE",
+      "source_sequence": 7620,
+      "event_timestamp": "2024-11-12 19:00:00",
+      "payload": {
+        "patient_id": "PAT-01888",
+        "full_name": "Kavya Kapoor",
+        "date_of_birth": "1959-10-08",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09010",
+      "operation": "INSERT",
+      "source_sequence": 7800,
+      "event_timestamp": "2025-01-01 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09010",
+        "full_name": "Neha Kapoor",
+        "date_of_birth": "1971-02-21",
+        "city": "Hyderabad",
+        "registration_date": "2025-01-01",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04487",
+      "operation": "UPDATE",
+      "source_sequence": 7570,
+      "event_timestamp": "2024-09-30 14:00:00",
+      "payload": {
+        "patient_id": "PAT-04487",
+        "full_name": "Sneha Menon",
+        "date_of_birth": "2006-06-23",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02374",
+      "operation": "UPDATE",
+      "source_sequence": 6890,
+      "event_timestamp": "2024-10-12 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02374",
+        "full_name": "Arjun Mehta",
+        "date_of_birth": "2002-07-20",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00909",
+      "operation": "UPDATE",
+      "source_sequence": 6010,
+      "event_timestamp": "2024-08-25 19:00:00",
+      "payload": {
+        "patient_id": "PAT-00909",
+        "full_name": "Neha Desai",
+        "date_of_birth": "1966-12-22",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00789",
+      "operation": "UPDATE",
+      "source_sequence": 6590,
+      "event_timestamp": "2025-01-09 09:00:00",
+      "payload": {
+        "patient_id": "PAT-00789",
+        "full_name": "Sneha Gupta",
+        "date_of_birth": "1963-08-03",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04088",
+      "operation": "UPDATE",
+      "source_sequence": 6750,
+      "event_timestamp": "2024-08-14 09:00:00",
+      "payload": {
+        "patient_id": "PAT-04088",
+        "full_name": "Nandini Sen",
+        "date_of_birth": "1964-04-19",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03988",
+      "operation": "UPDATE",
+      "source_sequence": 6840,
+      "event_timestamp": "2024-07-12 08:00:00",
+      "payload": {
+        "patient_id": "PAT-03988",
+        "full_name": "Vihaan Bhat",
+        "date_of_birth": "1986-03-26",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04064",
+      "operation": "UPDATE",
+      "source_sequence": 7040,
+      "event_timestamp": "2025-01-10 10:00:00",
+      "payload": {
+        "patient_id": "PAT-04064",
+        "full_name": "Karan Kulkarni",
+        "date_of_birth": "1987-05-23",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01958",
+      "operation": "UPDATE",
+      "source_sequence": 7250,
+      "event_timestamp": "2024-12-18 10:00:00",
+      "payload": {
+        "patient_id": "PAT-01958",
+        "full_name": "Sneha Chatterjee",
+        "date_of_birth": "1970-05-13",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02451",
+      "operation": "UPDATE",
+      "source_sequence": 7470,
+      "event_timestamp": "2024-07-19 14:00:00",
+      "payload": {
+        "patient_id": "PAT-02451",
+        "full_name": "Deepak Kapoor",
+        "date_of_birth": "1957-06-22",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02814",
+      "operation": "UPDATE",
+      "source_sequence": 6700,
+      "event_timestamp": "2024-11-18 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02814",
+        "full_name": "Varun Nair",
+        "date_of_birth": "1966-05-18",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04270",
+      "operation": "UPDATE",
+      "source_sequence": 7360,
+      "event_timestamp": "2024-07-17 10:00:00",
+      "payload": {
+        "patient_id": "PAT-04270",
+        "full_name": "Karan Banerjee",
+        "date_of_birth": "1978-02-19",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09020",
+      "operation": "INSERT",
+      "source_sequence": 7900,
+      "event_timestamp": "2025-01-11 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09020",
+        "full_name": "Ananya Nair",
+        "date_of_birth": "1980-05-19",
+        "city": "Chennai",
+        "registration_date": "2025-01-11",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04056",
+      "operation": "UPDATE",
+      "source_sequence": 6329,
+      "event_timestamp": "2024-12-18 09:00:00",
+      "payload": {
+        "patient_id": "PAT-04056",
+        "full_name": "Arjun Banerjee",
+        "date_of_birth": "2006-03-11",
+        "city": "Bengaluru",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03100",
+      "operation": "UPDATE",
+      "source_sequence": 6120,
+      "event_timestamp": "2025-01-22 13:00:00",
+      "payload": {
+        "patient_id": "PAT-03100",
+        "full_name": "Kabir Gupta",
+        "date_of_birth": "1974-11-26",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03246",
+      "operation": "UPDATE",
+      "source_sequence": 7750,
+      "event_timestamp": "2024-07-22 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03246",
+        "full_name": "Shruti Verma",
+        "date_of_birth": "1995-09-21",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01860",
+      "operation": "UPDATE",
+      "source_sequence": 7720,
+      "event_timestamp": "2024-09-24 10:00:00",
+      "payload": {
+        "patient_id": "PAT-01860",
+        "full_name": "Divya Bhat",
+        "date_of_birth": "1968-07-30",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01110",
+      "operation": "UPDATE",
+      "source_sequence": 7010,
+      "event_timestamp": "2025-01-11 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01110",
+        "full_name": "Ananya Verma",
+        "date_of_birth": "1954-10-11",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02130",
+      "operation": "UPDATE",
+      "source_sequence": 6089,
+      "event_timestamp": "2024-07-29 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02130",
+        "full_name": "Siddharth Mehta",
+        "date_of_birth": "1947-05-13",
+        "city": "Hyderabad",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00587",
+      "operation": "UPDATE",
+      "source_sequence": 6250,
+      "event_timestamp": "2024-07-06 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00587",
+        "full_name": "Suresh Agarwal",
+        "date_of_birth": "1947-06-17",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01237",
+      "operation": "UPDATE",
+      "source_sequence": 7110,
+      "event_timestamp": "2024-07-04 17:00:00",
+      "payload": {
+        "patient_id": "PAT-01237",
+        "full_name": "Aarav Mehta",
+        "date_of_birth": "1946-05-01",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01197",
+      "operation": "UPDATE",
+      "source_sequence": 7550,
+      "event_timestamp": "2025-01-05 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01197",
+        "full_name": "Suresh Patel",
+        "date_of_birth": "1968-03-31",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04317",
+      "operation": "UPDATE",
+      "source_sequence": 6800,
+      "event_timestamp": "2024-08-05 12:00:00",
+      "payload": {
+        "patient_id": "PAT-04317",
+        "full_name": "Aisha Kulkarni",
+        "date_of_birth": "1956-08-13",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01839",
+      "operation": "UPDATE",
+      "source_sequence": 6180,
+      "event_timestamp": "2025-02-04 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01839",
+        "full_name": "Meera Agarwal",
+        "date_of_birth": "2004-03-08",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00550",
+      "operation": "UPDATE",
+      "source_sequence": 7530,
+      "event_timestamp": "2025-01-14 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00550",
+        "full_name": "Tanvi Singh",
+        "date_of_birth": "2006-08-18",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00572",
+      "operation": "UPDATE",
+      "source_sequence": 7600,
+      "event_timestamp": "2024-07-19 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00572",
+        "full_name": "Kavya Sen",
+        "date_of_birth": "1951-07-03",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02209",
+      "operation": "UPDATE",
+      "source_sequence": 7730,
+      "event_timestamp": "2024-09-16 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02209",
+        "full_name": "Meera Reddy",
+        "date_of_birth": "1972-12-13",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01044",
+      "operation": "UPDATE",
+      "source_sequence": 6460,
+      "event_timestamp": "2024-07-10 17:00:00",
+      "payload": {
+        "patient_id": "PAT-01044",
+        "full_name": "Neha Agarwal",
+        "date_of_birth": "1953-04-19",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00035",
+      "operation": "DELETE",
+      "source_sequence": 8190,
+      "event_timestamp": "2025-02-15 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00035",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01930",
+      "operation": "UPDATE",
+      "source_sequence": 6770,
+      "event_timestamp": "2024-12-01 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01930",
+        "full_name": "Varun Nair",
+        "date_of_birth": "2003-06-27",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02106",
+      "operation": "UPDATE",
+      "source_sequence": 6340,
+      "event_timestamp": "2024-09-04 11:00:00",
+      "payload": {
+        "patient_id": "PAT-02106",
+        "full_name": "Kabir Gupta",
+        "date_of_birth": "1984-08-13",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01319",
+      "operation": "UPDATE",
+      "source_sequence": 7500,
+      "event_timestamp": "2024-08-25 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01319",
+        "full_name": "Vikram Joshi",
+        "date_of_birth": "2002-01-08",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03192",
+      "operation": "UPDATE",
+      "source_sequence": 6130,
+      "event_timestamp": "2024-09-26 09:00:00",
+      "payload": {
+        "patient_id": "PAT-03192",
+        "full_name": "Tanvi Bhat",
+        "date_of_birth": "1979-08-07",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09027",
+      "operation": "INSERT",
+      "source_sequence": 7970,
+      "event_timestamp": "2025-01-18 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09027",
+        "full_name": "Deepak Banerjee",
+        "date_of_birth": "1971-09-04",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-18",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00033",
+      "operation": "DELETE",
+      "source_sequence": 8170,
+      "event_timestamp": "2025-02-13 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00033",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02627",
+      "operation": "UPDATE",
+      "source_sequence": 6930,
+      "event_timestamp": "2024-09-29 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02627",
+        "full_name": "Aisha Singh",
+        "date_of_birth": "1974-07-15",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01765",
+      "operation": "UPDATE",
+      "source_sequence": 7450,
+      "event_timestamp": "2024-10-10 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01765",
+        "full_name": "Nikhil Bhat",
+        "date_of_birth": "1949-04-23",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00048",
+      "operation": "UPDATE",
+      "source_sequence": 7389,
+      "event_timestamp": "2024-12-14 09:00:00",
+      "payload": {
+        "patient_id": "PAT-00048",
+        "full_name": "Pranav Banerjee",
+        "date_of_birth": "1952-08-13",
+        "city": "Delhi",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00647",
+      "operation": "UPDATE",
+      "source_sequence": 6780,
+      "event_timestamp": "2024-11-20 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00647",
+        "full_name": "Vikram Malhotra",
+        "date_of_birth": "1982-12-30",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04070",
+      "operation": "UPDATE",
+      "source_sequence": 6350,
+      "event_timestamp": "2024-11-29 10:00:00",
+      "payload": {
+        "patient_id": "PAT-04070",
+        "full_name": "Diya Singh",
+        "date_of_birth": "1974-07-19",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03397",
+      "operation": "UPDATE",
+      "source_sequence": 6470,
+      "event_timestamp": "2024-08-27 16:00:00",
+      "payload": {
+        "patient_id": "PAT-03397",
+        "full_name": "Vikram Banerjee",
+        "date_of_birth": "1977-08-07",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03220",
+      "operation": "UPDATE",
+      "source_sequence": 6200,
+      "event_timestamp": "2024-09-13 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03220",
+        "full_name": "Kavya Patel",
+        "date_of_birth": "1967-08-01",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01607",
+      "operation": "UPDATE",
+      "source_sequence": 6150,
+      "event_timestamp": "2025-01-10 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01607",
+        "full_name": "Aditya Sharma",
+        "date_of_birth": "1973-03-19",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03435",
+      "operation": "UPDATE",
+      "source_sequence": 6260,
+      "event_timestamp": "2024-08-06 08:00:00",
+      "payload": {
+        "patient_id": "PAT-03435",
+        "full_name": "Meera Chatterjee",
+        "date_of_birth": "1962-07-12",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02420",
+      "operation": "UPDATE",
+      "source_sequence": 6610,
+      "event_timestamp": "2024-08-08 17:00:00",
+      "payload": {
+        "patient_id": "PAT-02420",
+        "full_name": "Kavya Agarwal",
+        "date_of_birth": "1967-08-13",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02040",
+      "operation": "UPDATE",
+      "source_sequence": 6629,
+      "event_timestamp": "2024-10-11 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02040",
+        "full_name": "Vikram Nair",
+        "date_of_birth": "1970-07-20",
+        "city": "Chennai",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01454",
+      "operation": "UPDATE",
+      "source_sequence": 6540,
+      "event_timestamp": "2024-08-13 16:00:00",
+      "payload": {
+        "patient_id": "PAT-01454",
+        "full_name": "Meera Chatterjee",
+        "date_of_birth": "1998-03-19",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01080",
+      "operation": "UPDATE",
+      "source_sequence": 6230,
+      "event_timestamp": "2024-09-04 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01080",
+        "full_name": "Deepak Joshi",
+        "date_of_birth": "1958-03-21",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00104",
+      "operation": "UPDATE",
+      "source_sequence": 6420,
+      "event_timestamp": "2024-12-26 09:00:00",
+      "payload": {
+        "patient_id": "PAT-00104",
+        "full_name": "Aarav Pillai",
+        "date_of_birth": "1963-04-26",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00557",
+      "operation": "UPDATE",
+      "source_sequence": 7030,
+      "event_timestamp": "2024-12-13 11:00:00",
+      "payload": {
+        "patient_id": "PAT-00557",
+        "full_name": "Divya Mishra",
+        "date_of_birth": "1958-10-28",
+        "city": "Delhi",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00802",
+      "operation": "UPDATE",
+      "source_sequence": 7210,
+      "event_timestamp": "2024-11-05 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00802",
+        "full_name": "Priya Das",
+        "date_of_birth": "1975-02-11",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09018",
+      "operation": "INSERT",
+      "source_sequence": 7880,
+      "event_timestamp": "2025-01-09 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09018",
+        "full_name": "Arjun Verma",
+        "date_of_birth": "1998-04-06",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-09",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03621",
+      "operation": "UPDATE",
+      "source_sequence": 7100,
+      "event_timestamp": "2024-11-06 15:00:00",
+      "payload": {
+        "patient_id": "PAT-03621",
+        "full_name": "Aisha Malhotra",
+        "date_of_birth": "1996-12-27",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01329",
+      "operation": "UPDATE",
+      "source_sequence": 6390,
+      "event_timestamp": "2024-07-08 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01329",
+        "full_name": "Tanvi Verma",
+        "date_of_birth": "1967-11-06",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01639",
+      "operation": "UPDATE",
+      "source_sequence": 6100,
+      "event_timestamp": "2024-12-15 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01639",
+        "full_name": "Ishita Patel",
+        "date_of_birth": "1958-02-28",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09030",
+      "operation": "INSERT",
+      "source_sequence": 8000,
+      "event_timestamp": "2025-01-21 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09030",
+        "full_name": "Nandini Reddy",
+        "date_of_birth": "2003-06-04",
+        "city": "Delhi",
+        "registration_date": "2025-01-21",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03467",
+      "operation": "UPDATE",
+      "source_sequence": 7580,
+      "event_timestamp": "2024-08-01 11:00:00",
+      "payload": {
+        "patient_id": "PAT-03467",
+        "full_name": "Sneha Iyer",
+        "date_of_birth": "1992-08-01",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00730",
+      "operation": "UPDATE",
+      "source_sequence": 7080,
+      "event_timestamp": "2024-10-17 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00730",
+        "full_name": "Tanvi Gupta",
+        "date_of_birth": "1964-08-30",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04331",
+      "operation": "UPDATE",
+      "source_sequence": 6980,
+      "event_timestamp": "2024-12-28 17:00:00",
+      "payload": {
+        "patient_id": "PAT-04331",
+        "full_name": "Ishita Mishra",
+        "date_of_birth": "1961-03-31",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01701",
+      "operation": "UPDATE",
+      "source_sequence": 6450,
+      "event_timestamp": "2025-01-31 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01701",
+        "full_name": "Kabir Mishra",
+        "date_of_birth": "1976-07-17",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01951",
+      "operation": "UPDATE",
+      "source_sequence": 7430,
+      "event_timestamp": "2025-02-04 16:00:00",
+      "payload": {
+        "patient_id": "PAT-01951",
+        "full_name": "Nandini Pillai",
+        "date_of_birth": "2003-05-17",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01767",
+      "operation": "UPDATE",
+      "source_sequence": 7640,
+      "event_timestamp": "2024-08-26 12:00:00",
+      "payload": {
+        "patient_id": "PAT-01767",
+        "full_name": "Karan Kapoor",
+        "date_of_birth": "1946-01-18",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00038",
+      "operation": "UPDATE",
+      "source_sequence": 6530,
+      "event_timestamp": "2024-12-29 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00038",
+        "full_name": "Deepak Menon",
+        "date_of_birth": "1958-03-16",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03477",
+      "operation": "UPDATE",
+      "source_sequence": 6520,
+      "event_timestamp": "2024-09-08 08:00:00",
+      "payload": {
+        "patient_id": "PAT-03477",
+        "full_name": "Sneha Patel",
+        "date_of_birth": "1953-05-30",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01724",
+      "operation": "UPDATE",
+      "source_sequence": 6360,
+      "event_timestamp": "2024-10-10 12:00:00",
+      "payload": {
+        "patient_id": "PAT-01724",
+        "full_name": "Divya Gupta",
+        "date_of_birth": "2002-01-28",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03762",
+      "operation": "UPDATE",
+      "source_sequence": 7679,
+      "event_timestamp": "2024-10-13 18:00:00",
+      "payload": {
+        "patient_id": "PAT-03762",
+        "full_name": "Karan Menon",
+        "date_of_birth": "1998-03-21",
+        "city": "Mumbai",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00027",
+      "operation": "DELETE",
+      "source_sequence": 8110,
+      "event_timestamp": "2025-02-07 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00027",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09011",
+      "operation": "INSERT",
+      "source_sequence": 7810,
+      "event_timestamp": "2025-01-02 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09011",
+        "full_name": "Suresh Banerjee",
+        "date_of_birth": "1971-04-12",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-02",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00927",
+      "operation": "UPDATE",
+      "source_sequence": 6690,
+      "event_timestamp": "2024-12-13 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00927",
+        "full_name": "Sneha Agarwal",
+        "date_of_birth": "1970-07-03",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09019",
+      "operation": "INSERT",
+      "source_sequence": 7890,
+      "event_timestamp": "2025-01-10 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09019",
+        "full_name": "Suresh Patel",
+        "date_of_birth": "1975-06-25",
+        "city": "Delhi",
+        "registration_date": "2025-01-10",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03309",
+      "operation": "UPDATE",
+      "source_sequence": 7590,
+      "event_timestamp": "2024-12-17 19:00:00",
+      "payload": {
+        "patient_id": "PAT-03309",
+        "full_name": "Aarav Verma",
+        "date_of_birth": "1979-12-30",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03364",
+      "operation": "UPDATE",
+      "source_sequence": 7330,
+      "event_timestamp": "2024-11-24 09:00:00",
+      "payload": {
+        "patient_id": "PAT-03364",
+        "full_name": "Deepak Sen",
+        "date_of_birth": "1982-03-23",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02377",
+      "operation": "UPDATE",
+      "source_sequence": 6830,
+      "event_timestamp": "2024-12-26 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02377",
+        "full_name": "Aditi Rao",
+        "date_of_birth": "1945-05-25",
+        "city": "Delhi",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04000",
+      "operation": "UPDATE",
+      "source_sequence": 6640,
+      "event_timestamp": "2025-01-17 14:00:00",
+      "payload": {
+        "patient_id": "PAT-04000",
+        "full_name": "Karan Agarwal",
+        "date_of_birth": "1963-12-07",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00028",
+      "operation": "DELETE",
+      "source_sequence": 8120,
+      "event_timestamp": "2025-02-08 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00028",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03413",
+      "operation": "UPDATE",
+      "source_sequence": 6020,
+      "event_timestamp": "2024-08-16 10:00:00",
+      "payload": {
+        "patient_id": "PAT-03413",
+        "full_name": "Meera Reddy",
+        "date_of_birth": "1981-09-14",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01201",
+      "operation": "UPDATE",
+      "source_sequence": 7140,
+      "event_timestamp": "2025-01-04 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01201",
+        "full_name": "Pranav Sen",
+        "date_of_birth": "1992-03-19",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04437",
+      "operation": "UPDATE",
+      "source_sequence": 6030,
+      "event_timestamp": "2024-10-08 11:00:00",
+      "payload": {
+        "patient_id": "PAT-04437",
+        "full_name": "Rahul Das",
+        "date_of_birth": "1967-01-11",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09015",
+      "operation": "INSERT",
+      "source_sequence": 7850,
+      "event_timestamp": "2025-01-06 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09015",
+        "full_name": "Diya Agarwal",
+        "date_of_birth": "1992-12-23",
+        "city": "Hyderabad",
+        "registration_date": "2025-01-06",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02739",
+      "operation": "UPDATE",
+      "source_sequence": 6270,
+      "event_timestamp": "2024-12-07 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02739",
+        "full_name": "Riya Gupta",
+        "date_of_birth": "1993-03-27",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02712",
+      "operation": "UPDATE",
+      "source_sequence": 7130,
+      "event_timestamp": "2025-01-17 18:00:00",
+      "payload": {
+        "patient_id": "PAT-02712",
+        "full_name": "Aarav Sharma",
+        "date_of_birth": "1954-07-10",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00021",
+      "operation": "DELETE",
+      "source_sequence": 8050,
+      "event_timestamp": "2025-02-01 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00021",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09032",
+      "operation": "INSERT",
+      "source_sequence": 8020,
+      "event_timestamp": "2025-01-23 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09032",
+        "full_name": "Deepak Malhotra",
+        "date_of_birth": "1984-11-12",
+        "city": "Pune",
+        "registration_date": "2025-01-23",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00854",
+      "operation": "UPDATE",
+      "source_sequence": 6900,
+      "event_timestamp": "2024-10-14 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00854",
+        "full_name": "Meera Malhotra",
+        "date_of_birth": "1993-03-12",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02739",
+      "operation": "UPDATE",
+      "source_sequence": 6270,
+      "event_timestamp": "2024-12-07 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02739",
+        "full_name": "Riya Gupta",
+        "date_of_birth": "1993-03-27",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03180",
+      "operation": "UPDATE",
+      "source_sequence": 6730,
+      "event_timestamp": "2024-10-17 10:00:00",
+      "payload": {
+        "patient_id": "PAT-03180",
+        "full_name": "Ishita Gupta",
+        "date_of_birth": "1963-04-17",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09026",
+      "operation": "INSERT",
+      "source_sequence": 7960,
+      "event_timestamp": "2025-01-17 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09026",
+        "full_name": "Meera Pillai",
+        "date_of_birth": "1984-01-23",
+        "city": "Mumbai",
+        "registration_date": "2025-01-17",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01592",
+      "operation": "UPDATE",
+      "source_sequence": 7400,
+      "event_timestamp": "2024-09-14 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01592",
+        "full_name": "Neha Das",
+        "date_of_birth": "1969-09-12",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00565",
+      "operation": "UPDATE",
+      "source_sequence": 6070,
+      "event_timestamp": "2024-10-20 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00565",
+        "full_name": "Pranav Bhat",
+        "date_of_birth": "1947-12-23",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02603",
+      "operation": "UPDATE",
+      "source_sequence": 6080,
+      "event_timestamp": "2024-10-08 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02603",
+        "full_name": "Manish Chatterjee",
+        "date_of_birth": "1955-11-09",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00132",
+      "operation": "UPDATE",
+      "source_sequence": 7310,
+      "event_timestamp": "2024-12-20 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00132",
+        "full_name": "Sneha Gupta",
+        "date_of_birth": "1964-10-07",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02212",
+      "operation": "UPDATE",
+      "source_sequence": 7460,
+      "event_timestamp": "2024-08-19 13:00:00",
+      "payload": {
+        "patient_id": "PAT-02212",
+        "full_name": "Manish Kulkarni",
+        "date_of_birth": "1971-06-03",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04004",
+      "operation": "UPDATE",
+      "source_sequence": 7270,
+      "event_timestamp": "2024-10-23 18:00:00",
+      "payload": {
+        "patient_id": "PAT-04004",
+        "full_name": "Vikram Nair",
+        "date_of_birth": "1990-02-07",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02603",
+      "operation": "UPDATE",
+      "source_sequence": 6080,
+      "event_timestamp": "2024-10-08 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02603",
+        "full_name": "Manish Chatterjee",
+        "date_of_birth": "1955-11-09",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03456",
+      "operation": "UPDATE",
+      "source_sequence": 6990,
+      "event_timestamp": "2024-07-10 12:00:00",
+      "payload": {
+        "patient_id": "PAT-03456",
+        "full_name": "Aditi Nair",
+        "date_of_birth": "1992-06-20",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01273",
+      "operation": "UPDATE",
+      "source_sequence": 7780,
+      "event_timestamp": "2024-11-18 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01273",
+        "full_name": "Nandini Joshi",
+        "date_of_birth": "1973-06-04",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00191",
+      "operation": "UPDATE",
+      "source_sequence": 6600,
+      "event_timestamp": "2024-12-20 12:00:00",
+      "payload": {
+        "patient_id": "PAT-00191",
+        "full_name": "Tanvi Sharma",
+        "date_of_birth": "1998-07-19",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00406",
+      "operation": "UPDATE",
+      "source_sequence": 7770,
+      "event_timestamp": "2024-09-13 18:00:00",
+      "payload": {
+        "patient_id": "PAT-00406",
+        "full_name": "Karan Chatterjee",
+        "date_of_birth": "1985-02-14",
+        "city": "Kolkata",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00029",
+      "operation": "DELETE",
+      "source_sequence": 8130,
+      "event_timestamp": "2025-02-09 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00029",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02908",
+      "operation": "UPDATE",
+      "source_sequence": 7000,
+      "event_timestamp": "2024-09-26 14:00:00",
+      "payload": {
+        "patient_id": "PAT-02908",
+        "full_name": "Varun Kapoor",
+        "date_of_birth": "2004-02-07",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03574",
+      "operation": "UPDATE",
+      "source_sequence": 6740,
+      "event_timestamp": "2024-07-07 10:00:00",
+      "payload": {
+        "patient_id": "PAT-03574",
+        "full_name": "Siddharth Mehta",
+        "date_of_birth": "1993-07-14",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04432",
+      "operation": "UPDATE",
+      "source_sequence": 6940,
+      "event_timestamp": "2024-12-15 15:00:00",
+      "payload": {
+        "patient_id": "PAT-04432",
+        "full_name": "Vihaan Nair",
+        "date_of_birth": "1967-01-08",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04424",
+      "operation": "UPDATE",
+      "source_sequence": 7760,
+      "event_timestamp": "2025-01-22 15:00:00",
+      "payload": {
+        "patient_id": "PAT-04424",
+        "full_name": "Vikram Joshi",
+        "date_of_birth": "1950-07-15",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09012",
+      "operation": "INSERT",
+      "source_sequence": 7820,
+      "event_timestamp": "2025-01-03 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09012",
+        "full_name": "Ishita Bhat",
+        "date_of_birth": "1997-12-02",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-03",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01549",
+      "operation": "UPDATE",
+      "source_sequence": 7090,
+      "event_timestamp": "2024-07-06 19:00:00",
+      "payload": {
+        "patient_id": "PAT-01549",
+        "full_name": "Riya Reddy",
+        "date_of_birth": "1980-09-09",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01278",
+      "operation": "UPDATE",
+      "source_sequence": 6280,
+      "event_timestamp": "2024-11-06 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01278",
+        "full_name": "Manish Verma",
+        "date_of_birth": "1992-06-22",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02502",
+      "operation": "UPDATE",
+      "source_sequence": 6320,
+      "event_timestamp": "2024-10-17 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02502",
+        "full_name": "Diya Joshi",
+        "date_of_birth": "2004-08-30",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02408",
+      "operation": "UPDATE",
+      "source_sequence": 6570,
+      "event_timestamp": "2024-07-01 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02408",
+        "full_name": "Suresh Sharma",
+        "date_of_birth": "1958-07-02",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09022",
+      "operation": "INSERT",
+      "source_sequence": 7920,
+      "event_timestamp": "2025-01-13 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09022",
+        "full_name": "Meera Mishra",
+        "date_of_birth": "1977-11-08",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-13",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00104",
+      "operation": "UPDATE",
+      "source_sequence": 6420,
+      "event_timestamp": "2024-12-26 09:00:00",
+      "payload": {
+        "patient_id": "PAT-00104",
+        "full_name": "Aarav Pillai",
+        "date_of_birth": "1963-04-26",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09024",
+      "operation": "INSERT",
+      "source_sequence": 7940,
+      "event_timestamp": "2025-01-15 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09024",
+        "full_name": "Sneha Pillai",
+        "date_of_birth": "1966-09-06",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-15",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00490",
+      "operation": "UPDATE",
+      "source_sequence": 6380,
+      "event_timestamp": "2024-10-28 15:00:00",
+      "payload": {
+        "patient_id": "PAT-00490",
+        "full_name": "Pooja Singh",
+        "date_of_birth": "2002-06-09",
+        "city": "Kolkata",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01217",
+      "operation": "UPDATE",
+      "source_sequence": 6860,
+      "event_timestamp": "2024-08-03 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01217",
+        "full_name": "Karan Reddy",
+        "date_of_birth": "1970-03-18",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02408",
+      "operation": "UPDATE",
+      "source_sequence": 6570,
+      "event_timestamp": "2024-07-01 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02408",
+        "full_name": "Suresh Sharma",
+        "date_of_birth": "1958-07-02",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00018",
+      "operation": "UPDATE",
+      "source_sequence": 7220,
+      "event_timestamp": "2025-01-20 18:00:00",
+      "payload": {
+        "patient_id": "PAT-00018",
+        "full_name": "Aditya Patel",
+        "date_of_birth": "1958-08-24",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00023",
+      "operation": "DELETE",
+      "source_sequence": 8070,
+      "event_timestamp": "2025-02-03 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00023",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00088",
+      "operation": "UPDATE",
+      "source_sequence": 6710,
+      "event_timestamp": "2025-02-03 14:00:00",
+      "payload": {
+        "patient_id": "PAT-00088",
+        "full_name": "Priya Mehta",
+        "date_of_birth": "1975-06-16",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00048",
+      "operation": "UPDATE",
+      "source_sequence": 7390,
+      "event_timestamp": "2025-01-03 09:00:00",
+      "payload": {
+        "patient_id": "PAT-00048",
+        "full_name": "Pranav Banerjee",
+        "date_of_birth": "1952-08-13",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03276",
+      "operation": "UPDATE",
+      "source_sequence": 6430,
+      "event_timestamp": "2024-10-18 19:00:00",
+      "payload": {
+        "patient_id": "PAT-03276",
+        "full_name": "Nandini Banerjee",
+        "date_of_birth": "1951-06-29",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01144",
+      "operation": "UPDATE",
+      "source_sequence": 6159,
+      "event_timestamp": "2024-07-16 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01144",
+        "full_name": "Aditi Kapoor",
+        "date_of_birth": "1985-01-14",
+        "city": "Bengaluru",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00269",
+      "operation": "UPDATE",
+      "source_sequence": 6670,
+      "event_timestamp": "2024-08-31 15:00:00",
+      "payload": {
+        "patient_id": "PAT-00269",
+        "full_name": "Pooja Verma",
+        "date_of_birth": "1961-12-31",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01192",
+      "operation": "UPDATE",
+      "source_sequence": 6970,
+      "event_timestamp": "2024-12-31 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01192",
+        "full_name": "Kabir Sen",
+        "date_of_birth": "1971-06-25",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00495",
+      "operation": "UPDATE",
+      "source_sequence": 7490,
+      "event_timestamp": "2024-11-07 15:00:00",
+      "payload": {
+        "patient_id": "PAT-00495",
+        "full_name": "Priya Chatterjee",
+        "date_of_birth": "1969-10-04",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01975",
+      "operation": "UPDATE",
+      "source_sequence": 6060,
+      "event_timestamp": "2024-09-23 13:00:00",
+      "payload": {
+        "patient_id": "PAT-01975",
+        "full_name": "Sneha Iyer",
+        "date_of_birth": "1954-08-04",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04424",
+      "operation": "UPDATE",
+      "source_sequence": 7760,
+      "event_timestamp": "2025-01-22 15:00:00",
+      "payload": {
+        "patient_id": "PAT-04424",
+        "full_name": "Vikram Joshi",
+        "date_of_birth": "1950-07-15",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00072",
+      "operation": "UPDATE",
+      "source_sequence": 7710,
+      "event_timestamp": "2024-11-19 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00072",
+        "full_name": "Rohan Verma",
+        "date_of_birth": "2001-04-04",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02325",
+      "operation": "UPDATE",
+      "source_sequence": 7370,
+      "event_timestamp": "2024-10-11 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02325",
+        "full_name": "Divya Bhat",
+        "date_of_birth": "1988-05-27",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04043",
+      "operation": "UPDATE",
+      "source_sequence": 6110,
+      "event_timestamp": "2024-11-16 11:00:00",
+      "payload": {
+        "patient_id": "PAT-04043",
+        "full_name": "Manish Malhotra",
+        "date_of_birth": "1978-04-28",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04382",
+      "operation": "UPDATE",
+      "source_sequence": 7740,
+      "event_timestamp": "2024-12-16 10:00:00",
+      "payload": {
+        "patient_id": "PAT-04382",
+        "full_name": "Diya Sharma",
+        "date_of_birth": "1957-07-25",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00032",
+      "operation": "DELETE",
+      "source_sequence": 8160,
+      "event_timestamp": "2025-02-12 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00032",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04292",
+      "operation": "UPDATE",
+      "source_sequence": 7240,
+      "event_timestamp": "2024-09-26 17:00:00",
+      "payload": {
+        "patient_id": "PAT-04292",
+        "full_name": "Nandini Rao",
+        "date_of_birth": "2006-01-17",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02693",
+      "operation": "UPDATE",
+      "source_sequence": 6480,
+      "event_timestamp": "2024-07-01 17:00:00",
+      "payload": {
+        "patient_id": "PAT-02693",
+        "full_name": "Nandini Desai",
+        "date_of_birth": "1961-12-25",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03180",
+      "operation": "UPDATE",
+      "source_sequence": 6730,
+      "event_timestamp": "2024-10-17 10:00:00",
+      "payload": {
+        "patient_id": "PAT-03180",
+        "full_name": "Ishita Gupta",
+        "date_of_birth": "1963-04-17",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01960",
+      "operation": "UPDATE",
+      "source_sequence": 7380,
+      "event_timestamp": "2025-01-28 10:00:00",
+      "payload": {
+        "patient_id": "PAT-01960",
+        "full_name": "Ishita Malhotra",
+        "date_of_birth": "1943-02-18",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00909",
+      "operation": "UPDATE",
+      "source_sequence": 6010,
+      "event_timestamp": "2024-08-25 19:00:00",
+      "payload": {
+        "patient_id": "PAT-00909",
+        "full_name": "Neha Desai",
+        "date_of_birth": "1966-12-22",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01701",
+      "operation": "UPDATE",
+      "source_sequence": 6450,
+      "event_timestamp": "2025-01-31 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01701",
+        "full_name": "Kabir Mishra",
+        "date_of_birth": "1976-07-17",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03456",
+      "operation": "UPDATE",
+      "source_sequence": 6990,
+      "event_timestamp": "2024-07-10 12:00:00",
+      "payload": {
+        "patient_id": "PAT-03456",
+        "full_name": "Aditi Nair",
+        "date_of_birth": "1992-06-20",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00132",
+      "operation": "UPDATE",
+      "source_sequence": 7310,
+      "event_timestamp": "2024-12-20 17:00:00",
+      "payload": {
+        "patient_id": "PAT-00132",
+        "full_name": "Sneha Gupta",
+        "date_of_birth": "1964-10-07",
+        "city": "Chennai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04056",
+      "operation": "UPDATE",
+      "source_sequence": 6330,
+      "event_timestamp": "2025-01-07 09:00:00",
+      "payload": {
+        "patient_id": "PAT-04056",
+        "full_name": "Arjun Banerjee",
+        "date_of_birth": "2006-03-11",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03570",
+      "operation": "UPDATE",
+      "source_sequence": 7320,
+      "event_timestamp": "2024-12-09 09:00:00",
+      "payload": {
+        "patient_id": "PAT-03570",
+        "full_name": "Meera Verma",
+        "date_of_birth": "1994-07-20",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01117",
+      "operation": "UPDATE",
+      "source_sequence": 7440,
+      "event_timestamp": "2024-09-07 17:00:00",
+      "payload": {
+        "patient_id": "PAT-01117",
+        "full_name": "Aisha Agarwal",
+        "date_of_birth": "1944-05-19",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00091",
+      "operation": "UPDATE",
+      "source_sequence": 6680,
+      "event_timestamp": "2024-07-04 18:00:00",
+      "payload": {
+        "patient_id": "PAT-00091",
+        "full_name": "Kavya Kapoor",
+        "date_of_birth": "1973-06-20",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00730",
+      "operation": "UPDATE",
+      "source_sequence": 7080,
+      "event_timestamp": "2024-10-17 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00730",
+        "full_name": "Tanvi Gupta",
+        "date_of_birth": "1964-08-30",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00960",
+      "operation": "UPDATE",
+      "source_sequence": 7340,
+      "event_timestamp": "2024-11-19 16:00:00",
+      "payload": {
+        "patient_id": "PAT-00960",
+        "full_name": "Kavya Singh",
+        "date_of_birth": "1948-07-23",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09016",
+      "operation": "INSERT",
+      "source_sequence": 7860,
+      "event_timestamp": "2025-01-07 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09016",
+        "full_name": "Rahul Mishra",
+        "date_of_birth": "1963-04-10",
+        "city": "Mumbai",
+        "registration_date": "2025-01-07",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02040",
+      "operation": "UPDATE",
+      "source_sequence": 6630,
+      "event_timestamp": "2024-10-31 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02040",
+        "full_name": "Vikram Nair",
+        "date_of_birth": "1970-07-20",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02493",
+      "operation": "UPDATE",
+      "source_sequence": 6760,
+      "event_timestamp": "2024-12-29 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02493",
+        "full_name": "Nandini Iyer",
+        "date_of_birth": "2006-10-30",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01144",
+      "operation": "UPDATE",
+      "source_sequence": 6160,
+      "event_timestamp": "2024-08-05 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01144",
+        "full_name": "Aditi Kapoor",
+        "date_of_birth": "1985-01-14",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01553",
+      "operation": "UPDATE",
+      "source_sequence": 6650,
+      "event_timestamp": "2024-10-28 16:00:00",
+      "payload": {
+        "patient_id": "PAT-01553",
+        "full_name": "Sneha Joshi",
+        "date_of_birth": "1948-05-07",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00752",
+      "operation": "UPDATE",
+      "source_sequence": 7050,
+      "event_timestamp": "2024-09-19 14:00:00",
+      "payload": {
+        "patient_id": "PAT-00752",
+        "full_name": "Aditya Rao",
+        "date_of_birth": "1971-07-23",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02949",
+      "operation": "UPDATE",
+      "source_sequence": 7280,
+      "event_timestamp": "2024-10-02 08:00:00",
+      "payload": {
+        "patient_id": "PAT-02949",
+        "full_name": "Karan Menon",
+        "date_of_birth": "1995-07-31",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09017",
+      "operation": "INSERT",
+      "source_sequence": 7870,
+      "event_timestamp": "2025-01-08 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09017",
+        "full_name": "Rohan Patel",
+        "date_of_birth": "1984-06-05",
+        "city": "Pune",
+        "registration_date": "2025-01-08",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02181",
+      "operation": "UPDATE",
+      "source_sequence": 7650,
+      "event_timestamp": "2024-09-12 16:00:00",
+      "payload": {
+        "patient_id": "PAT-02181",
+        "full_name": "Suresh Reddy",
+        "date_of_birth": "1980-09-12",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09034",
+      "operation": "INSERT",
+      "source_sequence": 8040,
+      "event_timestamp": "2025-01-25 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09034",
+        "full_name": "Diya Das",
+        "date_of_birth": "1988-09-26",
+        "city": "Kolkata",
+        "registration_date": "2025-01-25",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04205",
+      "operation": "UPDATE",
+      "source_sequence": 6410,
+      "event_timestamp": "2024-09-21 10:00:00",
+      "payload": {
+        "patient_id": "PAT-04205",
+        "full_name": "Priya Kapoor",
+        "date_of_birth": "1989-08-22",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02964",
+      "operation": "UPDATE",
+      "source_sequence": 6550,
+      "event_timestamp": "2025-01-18 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02964",
+        "full_name": "Vihaan Singh",
+        "date_of_birth": "1972-07-12",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02769",
+      "operation": "UPDATE",
+      "source_sequence": 6400,
+      "event_timestamp": "2024-07-31 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02769",
+        "full_name": "Riya Malhotra",
+        "date_of_birth": "1984-02-29",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04182",
+      "operation": "UPDATE",
+      "source_sequence": 7420,
+      "event_timestamp": "2024-11-14 16:00:00",
+      "payload": {
+        "patient_id": "PAT-04182",
+        "full_name": "Neha Nair",
+        "date_of_birth": "1959-05-28",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02130",
+      "operation": "UPDATE",
+      "source_sequence": 6090,
+      "event_timestamp": "2024-08-18 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02130",
+        "full_name": "Siddharth Mehta",
+        "date_of_birth": "1947-05-13",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00927",
+      "operation": "UPDATE",
+      "source_sequence": 6689,
+      "event_timestamp": "2024-11-23 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00927",
+        "full_name": "Sneha Agarwal",
+        "date_of_birth": "1970-07-03",
+        "city": "Kolkata",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "SKIPPED_OUT_OF_ORDER"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01347",
+      "operation": "UPDATE",
+      "source_sequence": 7260,
+      "event_timestamp": "2024-10-21 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01347",
+        "full_name": "Aditi Verma",
+        "date_of_birth": "1946-09-07",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02648",
+      "operation": "UPDATE",
+      "source_sequence": 6720,
+      "event_timestamp": "2024-12-14 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02648",
+        "full_name": "Shruti Rao",
+        "date_of_birth": "1995-11-21",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00737",
+      "operation": "UPDATE",
+      "source_sequence": 6140,
+      "event_timestamp": "2024-11-27 19:00:00",
+      "payload": {
+        "patient_id": "PAT-00737",
+        "full_name": "Divya Desai",
+        "date_of_birth": "1993-11-26",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04142",
+      "operation": "UPDATE",
+      "source_sequence": 7020,
+      "event_timestamp": "2024-07-27 11:00:00",
+      "payload": {
+        "patient_id": "PAT-04142",
+        "full_name": "Aditi Agarwal",
+        "date_of_birth": "2004-12-28",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00901",
+      "operation": "UPDATE",
+      "source_sequence": 6000,
+      "event_timestamp": "2024-08-14 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00901",
+        "full_name": "Aarav Banerjee",
+        "date_of_birth": "1969-11-30",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00735",
+      "operation": "UPDATE",
+      "source_sequence": 7660,
+      "event_timestamp": "2024-09-29 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00735",
+        "full_name": "Rohan Joshi",
+        "date_of_birth": "1981-07-14",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02525",
+      "operation": "UPDATE",
+      "source_sequence": 6300,
+      "event_timestamp": "2024-08-14 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02525",
+        "full_name": "Ananya Verma",
+        "date_of_birth": "1985-01-06",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02908",
+      "operation": "UPDATE",
+      "source_sequence": 7000,
+      "event_timestamp": "2024-09-26 14:00:00",
+      "payload": {
+        "patient_id": "PAT-02908",
+        "full_name": "Varun Kapoor",
+        "date_of_birth": "2004-02-07",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03909",
+      "operation": "UPDATE",
+      "source_sequence": 6170,
+      "event_timestamp": "2024-07-04 11:00:00",
+      "payload": {
+        "patient_id": "PAT-03909",
+        "full_name": "Rohan Sharma",
+        "date_of_birth": "1964-05-03",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09031",
+      "operation": "INSERT",
+      "source_sequence": 8010,
+      "event_timestamp": "2025-01-22 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09031",
+        "full_name": "Diya Bhat",
+        "date_of_birth": "2001-09-07",
+        "city": "Chennai",
+        "registration_date": "2025-01-22",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02777",
+      "operation": "UPDATE",
+      "source_sequence": 6370,
+      "event_timestamp": "2024-11-22 08:00:00",
+      "payload": {
+        "patient_id": "PAT-02777",
+        "full_name": "Karan Gupta",
+        "date_of_birth": "1959-08-01",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02525",
+      "operation": "UPDATE",
+      "source_sequence": 6300,
+      "event_timestamp": "2024-08-14 09:00:00",
+      "payload": {
+        "patient_id": "PAT-02525",
+        "full_name": "Ananya Verma",
+        "date_of_birth": "1985-01-06",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03419",
+      "operation": "UPDATE",
+      "source_sequence": 6310,
+      "event_timestamp": "2024-08-30 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03419",
+        "full_name": "Diya Patel",
+        "date_of_birth": "1952-11-27",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02504",
+      "operation": "UPDATE",
+      "source_sequence": 7190,
+      "event_timestamp": "2025-02-04 17:00:00",
+      "payload": {
+        "patient_id": "PAT-02504",
+        "full_name": "Diya Desai",
+        "date_of_birth": "1982-07-23",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09025",
+      "operation": "INSERT",
+      "source_sequence": 7950,
+      "event_timestamp": "2025-01-16 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09025",
+        "full_name": "Priya Desai",
+        "date_of_birth": "1975-02-13",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-16",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02093",
+      "operation": "UPDATE",
+      "source_sequence": 7480,
+      "event_timestamp": "2024-09-18 18:00:00",
+      "payload": {
+        "patient_id": "PAT-02093",
+        "full_name": "Shruti Kulkarni",
+        "date_of_birth": "2003-07-13",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00535",
+      "operation": "UPDATE",
+      "source_sequence": 7060,
+      "event_timestamp": "2024-09-27 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00535",
+        "full_name": "Nikhil Sharma",
+        "date_of_birth": "2001-07-30",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01777",
+      "operation": "UPDATE",
+      "source_sequence": 6820,
+      "event_timestamp": "2024-10-16 08:00:00",
+      "payload": {
+        "patient_id": "PAT-01777",
+        "full_name": "Siddharth Patel",
+        "date_of_birth": "1981-03-31",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03487",
+      "operation": "UPDATE",
+      "source_sequence": 6950,
+      "event_timestamp": "2024-10-09 14:00:00",
+      "payload": {
+        "patient_id": "PAT-03487",
+        "full_name": "Siddharth Banerjee",
+        "date_of_birth": "1956-05-20",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00793",
+      "operation": "UPDATE",
+      "source_sequence": 7790,
+      "event_timestamp": "2024-12-21 18:00:00",
+      "payload": {
+        "patient_id": "PAT-00793",
+        "full_name": "Divya Kulkarni",
+        "date_of_birth": "2003-05-08",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02266",
+      "operation": "UPDATE",
+      "source_sequence": 6440,
+      "event_timestamp": "2024-10-13 17:00:00",
+      "payload": {
+        "patient_id": "PAT-02266",
+        "full_name": "Diya Mishra",
+        "date_of_birth": "1980-02-09",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00356",
+      "operation": "UPDATE",
+      "source_sequence": 7180,
+      "event_timestamp": "2024-08-25 12:00:00",
+      "payload": {
+        "patient_id": "PAT-00356",
+        "full_name": "Aisha Kapoor",
+        "date_of_birth": "1998-07-20",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03845",
+      "operation": "UPDATE",
+      "source_sequence": 7630,
+      "event_timestamp": "2024-11-26 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03845",
+        "full_name": "Nandini Mehta",
+        "date_of_birth": "1964-03-13",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04417",
+      "operation": "UPDATE",
+      "source_sequence": 7200,
+      "event_timestamp": "2024-08-05 13:00:00",
+      "payload": {
+        "patient_id": "PAT-04417",
+        "full_name": "Riya Mehta",
+        "date_of_birth": "1968-04-05",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03510",
+      "operation": "UPDATE",
+      "source_sequence": 6620,
+      "event_timestamp": "2024-08-18 13:00:00",
+      "payload": {
+        "patient_id": "PAT-03510",
+        "full_name": "Neha Bhat",
+        "date_of_birth": "1969-11-24",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00682",
+      "operation": "UPDATE",
+      "source_sequence": 6920,
+      "event_timestamp": "2025-01-09 11:00:00",
+      "payload": {
+        "patient_id": "PAT-00682",
+        "full_name": "Aditya Pillai",
+        "date_of_birth": "1950-10-21",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03589",
+      "operation": "UPDATE",
+      "source_sequence": 6039,
+      "event_timestamp": "2024-07-04 14:00:00",
+      "payload": {
+        "patient_id": "PAT-03589",
+        "full_name": "Rahul Pillai",
+        "date_of_birth": "1998-08-06",
+        "city": "Hyderabad",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04128",
+      "operation": "UPDATE",
+      "source_sequence": 6850,
+      "event_timestamp": "2024-09-18 09:00:00",
+      "payload": {
+        "patient_id": "PAT-04128",
+        "full_name": "Vihaan Agarwal",
+        "date_of_birth": "1968-10-10",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00730",
+      "operation": "UPDATE",
+      "source_sequence": 7079,
+      "event_timestamp": "2024-09-27 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00730",
+        "full_name": "Tanvi Gupta",
+        "date_of_birth": "1964-08-30",
+        "city": "Delhi",
+        "source_system": "STALE_REPLICA"
+      },
+      "outcome": "SKIPPED_OUT_OF_ORDER"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00034",
+      "operation": "DELETE",
+      "source_sequence": 8180,
+      "event_timestamp": "2025-02-14 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00034",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02215",
+      "operation": "UPDATE",
+      "source_sequence": 6190,
+      "event_timestamp": "2024-08-02 15:00:00",
+      "payload": {
+        "patient_id": "PAT-02215",
+        "full_name": "Diya Mishra",
+        "date_of_birth": "1976-08-02",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03454",
+      "operation": "UPDATE",
+      "source_sequence": 6490,
+      "event_timestamp": "2024-07-01 12:00:00",
+      "payload": {
+        "patient_id": "PAT-03454",
+        "full_name": "Neha Patel",
+        "date_of_birth": "1997-02-06",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02824",
+      "operation": "UPDATE",
+      "source_sequence": 7150,
+      "event_timestamp": "2024-07-18 10:00:00",
+      "payload": {
+        "patient_id": "PAT-02824",
+        "full_name": "Aisha Singh",
+        "date_of_birth": "2000-04-24",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01347",
+      "operation": "UPDATE",
+      "source_sequence": 7260,
+      "event_timestamp": "2024-10-21 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01347",
+        "full_name": "Aditi Verma",
+        "date_of_birth": "1946-09-07",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02783",
+      "operation": "UPDATE",
+      "source_sequence": 7560,
+      "event_timestamp": "2024-12-01 10:00:00",
+      "payload": {
+        "patient_id": "PAT-02783",
+        "full_name": "Manish Menon",
+        "date_of_birth": "1952-10-07",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00027",
+      "operation": "UPDATE",
+      "source_sequence": 6240,
+      "event_timestamp": "2024-12-18 13:00:00",
+      "payload": {
+        "patient_id": "PAT-00027",
+        "full_name": "Arjun Sharma",
+        "date_of_birth": "1944-09-08",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_OUT_OF_ORDER"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09029",
+      "operation": "INSERT",
+      "source_sequence": 7990,
+      "event_timestamp": "2025-01-20 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09029",
+        "full_name": "Kavya Malhotra",
+        "date_of_birth": "2002-02-13",
+        "city": "Mumbai",
+        "registration_date": "2025-01-20",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04292",
+      "operation": "UPDATE",
+      "source_sequence": 7240,
+      "event_timestamp": "2024-09-26 17:00:00",
+      "payload": {
+        "patient_id": "PAT-04292",
+        "full_name": "Nandini Rao",
+        "date_of_birth": "2006-01-17",
+        "city": "Kolkata",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00026",
+      "operation": "DELETE",
+      "source_sequence": 8100,
+      "event_timestamp": "2025-02-06 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00026",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02710",
+      "operation": "UPDATE",
+      "source_sequence": 7170,
+      "event_timestamp": "2024-11-30 17:00:00",
+      "payload": {
+        "patient_id": "PAT-02710",
+        "full_name": "Aditi Mishra",
+        "date_of_birth": "2004-03-30",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02776",
+      "operation": "UPDATE",
+      "source_sequence": 6510,
+      "event_timestamp": "2024-08-20 14:00:00",
+      "payload": {
+        "patient_id": "PAT-02776",
+        "full_name": "Priya Iyer",
+        "date_of_birth": "1996-11-27",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02723",
+      "operation": "UPDATE",
+      "source_sequence": 7160,
+      "event_timestamp": "2025-01-19 16:00:00",
+      "payload": {
+        "patient_id": "PAT-02723",
+        "full_name": "Diya Joshi",
+        "date_of_birth": "1970-07-21",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04347",
+      "operation": "UPDATE",
+      "source_sequence": 7350,
+      "event_timestamp": "2024-07-19 19:00:00",
+      "payload": {
+        "patient_id": "PAT-04347",
+        "full_name": "Ananya Iyer",
+        "date_of_birth": "1979-03-11",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02755",
+      "operation": "UPDATE",
+      "source_sequence": 6660,
+      "event_timestamp": "2024-10-13 11:00:00",
+      "payload": {
+        "patient_id": "PAT-02755",
+        "full_name": "Aisha Reddy",
+        "date_of_birth": "1978-11-23",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09028",
+      "operation": "INSERT",
+      "source_sequence": 7980,
+      "event_timestamp": "2025-01-19 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09028",
+        "full_name": "Shruti Mishra",
+        "date_of_birth": "1966-11-21",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-19",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04480",
+      "operation": "UPDATE",
+      "source_sequence": 7410,
+      "event_timestamp": "2024-09-30 12:00:00",
+      "payload": {
+        "patient_id": "PAT-04480",
+        "full_name": "Sneha Bhat",
+        "date_of_birth": "1988-06-25",
+        "city": "Pune",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02181",
+      "operation": "UPDATE",
+      "source_sequence": 7650,
+      "event_timestamp": "2024-09-12 16:00:00",
+      "payload": {
+        "patient_id": "PAT-02181",
+        "full_name": "Suresh Reddy",
+        "date_of_birth": "1980-09-12",
+        "city": "Hyderabad",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02626",
+      "operation": "UPDATE",
+      "source_sequence": 7520,
+      "event_timestamp": "2024-12-22 12:00:00",
+      "payload": {
+        "patient_id": "PAT-02626",
+        "full_name": "Nikhil Singh",
+        "date_of_birth": "1963-08-04",
+        "city": "Bengaluru",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00927",
+      "operation": "UPDATE",
+      "source_sequence": 6690,
+      "event_timestamp": "2024-12-13 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00927",
+        "full_name": "Sneha Agarwal",
+        "date_of_birth": "1970-07-03",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01224",
+      "operation": "UPDATE",
+      "source_sequence": 6580,
+      "event_timestamp": "2024-07-23 09:00:00",
+      "payload": {
+        "patient_id": "PAT-01224",
+        "full_name": "Rahul Bhat",
+        "date_of_birth": "1967-11-13",
+        "city": "Kolkata",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01313",
+      "operation": "UPDATE",
+      "source_sequence": 7670,
+      "event_timestamp": "2024-10-19 19:00:00",
+      "payload": {
+        "patient_id": "PAT-01313",
+        "full_name": "Manish Mehta",
+        "date_of_birth": "1980-02-25",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01913",
+      "operation": "UPDATE",
+      "source_sequence": 6870,
+      "event_timestamp": "2025-01-12 14:00:00",
+      "payload": {
+        "patient_id": "PAT-01913",
+        "full_name": "Aarav Verma",
+        "date_of_birth": "1995-09-20",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03014",
+      "operation": "UPDATE",
+      "source_sequence": 7230,
+      "event_timestamp": "2024-10-16 11:00:00",
+      "payload": {
+        "patient_id": "PAT-03014",
+        "full_name": "Divya Gupta",
+        "date_of_birth": "1965-02-06",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03800",
+      "operation": "UPDATE",
+      "source_sequence": 6810,
+      "event_timestamp": "2024-10-07 11:00:00",
+      "payload": {
+        "patient_id": "PAT-03800",
+        "full_name": "Ananya Joshi",
+        "date_of_birth": "1950-11-29",
+        "city": "Delhi",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04197",
+      "operation": "UPDATE",
+      "source_sequence": 6290,
+      "event_timestamp": "2024-09-19 14:00:00",
+      "payload": {
+        "patient_id": "PAT-04197",
+        "full_name": "Sneha Menon",
+        "date_of_birth": "2001-01-17",
+        "city": "Chennai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01001",
+      "operation": "UPDATE",
+      "source_sequence": 7300,
+      "event_timestamp": "2024-12-29 10:00:00",
+      "payload": {
+        "patient_id": "PAT-01001",
+        "full_name": "Shruti Mishra",
+        "date_of_birth": "1985-05-09",
+        "city": "Delhi",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01381",
+      "operation": "UPDATE",
+      "source_sequence": 7120,
+      "event_timestamp": "2024-07-16 18:00:00",
+      "payload": {
+        "patient_id": "PAT-01381",
+        "full_name": "Aisha Nair",
+        "date_of_birth": "1959-05-18",
+        "city": "Pune",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02098",
+      "operation": "UPDATE",
+      "source_sequence": 7700,
+      "event_timestamp": "2024-09-15 11:00:00",
+      "payload": {
+        "patient_id": "PAT-02098",
+        "full_name": "Aditi Malhotra",
+        "date_of_birth": "1964-02-09",
+        "city": "Mumbai",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01942",
+      "operation": "UPDATE",
+      "source_sequence": 6960,
+      "event_timestamp": "2024-07-01 15:00:00",
+      "payload": {
+        "patient_id": "PAT-01942",
+        "full_name": "Kabir Gupta",
+        "date_of_birth": "1966-07-24",
+        "city": "Hyderabad",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-02272",
+      "operation": "UPDATE",
+      "source_sequence": 6220,
+      "event_timestamp": "2024-09-25 19:00:00",
+      "payload": {
+        "patient_id": "PAT-02272",
+        "full_name": "Siddharth Kapoor",
+        "date_of_birth": "1964-04-01",
+        "city": "Mumbai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01549",
+      "operation": "UPDATE",
+      "source_sequence": 7090,
+      "event_timestamp": "2024-07-06 19:00:00",
+      "payload": {
+        "patient_id": "PAT-01549",
+        "full_name": "Riya Reddy",
+        "date_of_birth": "1980-09-09",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03589",
+      "operation": "UPDATE",
+      "source_sequence": 6040,
+      "event_timestamp": "2024-07-24 14:00:00",
+      "payload": {
+        "patient_id": "PAT-03589",
+        "full_name": "Rahul Pillai",
+        "date_of_birth": "1998-08-06",
+        "city": "Delhi",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09021",
+      "operation": "INSERT",
+      "source_sequence": 7910,
+      "event_timestamp": "2025-01-12 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09021",
+        "full_name": "Diya Iyer",
+        "date_of_birth": "1962-08-27",
+        "city": "Bengaluru",
+        "registration_date": "2025-01-12",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00024",
+      "operation": "DELETE",
+      "source_sequence": 8080,
+      "event_timestamp": "2025-02-04 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00024",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09033",
+      "operation": "INSERT",
+      "source_sequence": 8030,
+      "event_timestamp": "2025-01-24 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09033",
+        "full_name": "Deepak Mishra",
+        "date_of_birth": "1998-03-01",
+        "city": "Kolkata",
+        "registration_date": "2025-01-24",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-01261",
+      "operation": "UPDATE",
+      "source_sequence": 6210,
+      "event_timestamp": "2025-01-04 13:00:00",
+      "payload": {
+        "patient_id": "PAT-01261",
+        "full_name": "Kabir Verma",
+        "date_of_birth": "1995-07-03",
+        "city": "Pune",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03419",
+      "operation": "UPDATE",
+      "source_sequence": 6310,
+      "event_timestamp": "2024-08-30 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03419",
+        "full_name": "Diya Patel",
+        "date_of_birth": "1952-11-27",
+        "city": "Pune",
+        "source_system": "SQL_EHR_SOUTH"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00426",
+      "operation": "UPDATE",
+      "source_sequence": 7070,
+      "event_timestamp": "2025-01-23 12:00:00",
+      "payload": {
+        "patient_id": "PAT-00426",
+        "full_name": "Rohan Verma",
+        "date_of_birth": "1967-11-19",
+        "city": "Bengaluru",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03935",
+      "operation": "UPDATE",
+      "source_sequence": 6560,
+      "event_timestamp": "2024-07-19 17:00:00",
+      "payload": {
+        "patient_id": "PAT-03935",
+        "full_name": "Ishita Kulkarni",
+        "date_of_birth": "1959-12-12",
+        "city": "Mumbai",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00109",
+      "operation": "UPDATE",
+      "source_sequence": 7510,
+      "event_timestamp": "2024-08-01 10:00:00",
+      "payload": {
+        "patient_id": "PAT-00109",
+        "full_name": "Riya Banerjee",
+        "date_of_birth": "1984-12-13",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09013",
+      "operation": "INSERT",
+      "source_sequence": 7830,
+      "event_timestamp": "2025-01-04 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09013",
+        "full_name": "Vikram Joshi",
+        "date_of_birth": "1991-09-23",
+        "city": "Delhi",
+        "registration_date": "2025-01-04",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00304",
+      "operation": "UPDATE",
+      "source_sequence": 6790,
+      "event_timestamp": "2024-08-02 08:00:00",
+      "payload": {
+        "patient_id": "PAT-00304",
+        "full_name": "Pranav Agarwal",
+        "date_of_birth": "1955-09-07",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09023",
+      "operation": "INSERT",
+      "source_sequence": 7930,
+      "event_timestamp": "2025-01-14 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09023",
+        "full_name": "Aisha Verma",
+        "date_of_birth": "1961-01-07",
+        "city": "Kolkata",
+        "registration_date": "2025-01-14",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-09014",
+      "operation": "INSERT",
+      "source_sequence": 7840,
+      "event_timestamp": "2025-01-05 00:00:00",
+      "payload": {
+        "patient_id": "PAT-09014",
+        "full_name": "Nikhil Pillai",
+        "date_of_birth": "2002-01-08",
+        "city": "Delhi",
+        "registration_date": "2025-01-05",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "INSERTED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03762",
+      "operation": "UPDATE",
+      "source_sequence": 7680,
+      "event_timestamp": "2024-11-02 18:00:00",
+      "payload": {
+        "patient_id": "PAT-03762",
+        "full_name": "Karan Menon",
+        "date_of_birth": "1998-03-21",
+        "city": "Chennai",
+        "source_system": "PARTNER_API"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-00025",
+      "operation": "DELETE",
+      "source_sequence": 8090,
+      "event_timestamp": "2025-02-05 00:00:00",
+      "payload": {
+        "patient_id": "PAT-00025",
+        "reason": "Synthetic account closure"
+      },
+      "outcome": "SOFT_DELETED"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03435",
+      "operation": "UPDATE",
+      "source_sequence": 6260,
+      "event_timestamp": "2024-08-06 08:00:00",
+      "payload": {
+        "patient_id": "PAT-03435",
+        "full_name": "Meera Chatterjee",
+        "date_of_birth": "1962-07-12",
+        "city": "Hyderabad",
+        "source_system": "SQL_EHR_WEST"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-04432",
+      "operation": "UPDATE",
+      "source_sequence": 6940,
+      "event_timestamp": "2024-12-15 15:00:00",
+      "payload": {
+        "patient_id": "PAT-04432",
+        "full_name": "Vihaan Nair",
+        "date_of_birth": "1967-01-08",
+        "city": "Bengaluru",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "SKIPPED_DUPLICATE"
+    },
+    {
+      "entity": "patient",
+      "business_key": "PAT-03236",
+      "operation": "UPDATE",
+      "source_sequence": 6050,
+      "event_timestamp": "2024-11-03 12:00:00",
+      "payload": {
+        "patient_id": "PAT-03236",
+        "full_name": "Nikhil Gupta",
+        "date_of_birth": "1972-11-30",
+        "city": "Kolkata",
+        "source_system": "CSV_CLINIC_PORTAL"
+      },
+      "outcome": "UPDATED_NEW_VERSION"
+    }
+  ],
+  "patient_scd2_invariant": {
+    "valid": true,
+    "unique_keys": 4526,
+    "total_versions": 4731,
+    "historical_expired_rows": 205,
+    "soft_deleted_keys": 16,
+    "violations": 0
+  },
+  "clinic_scd2_invariant": {
+    "valid": true,
+    "unique_keys": 12,
+    "total_versions": 13,
+    "historical_expired_rows": 1,
+    "soft_deleted_keys": 0,
+    "violations": 0
+  }
+}

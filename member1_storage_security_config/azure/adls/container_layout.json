@@ -1,0 +1,12 @@
+{
+  "container": "carebridge-lakehouse",
+  "hierarchical_namespace": true,
+  "zones": ["landing", "bronze", "silver", "gold", "quarantine", "metadata", "checkpoints", "logs"],
+  "partitioning_strategy": {
+    "silver/appointments": "Partitioned by appointment_month (YYYY-MM) — avoids excessive small daily partitions while accelerating monthly BI range scans.",
+    "silver/visits": "Partitioned by visit_month (YYYY-MM).",
+    "silver/billing": "Partitioned by bill_month (YYYY-MM).",
+    "gold/*": "Unpartitioned compacted Delta tables (small-to-medium serving grain; compact + Z-ORDER on Azure Databricks)."
+  },
+  "simulation_mapping": "Local data/{zone}/ directory layout mirrors ADLS Gen2 container paths 1:1."
+}

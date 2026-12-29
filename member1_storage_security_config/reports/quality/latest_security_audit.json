@@ -1,0 +1,95 @@
+{
+  "run_id": "RUN-20261229034221-ec115",
+  "results": [
+    {
+      "role": "INGESTION_ROLE",
+      "zone": "landing",
+      "action": "write",
+      "resource": "data/landing/patients/",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "reason": "Role 'INGESTION_ROLE' granted WRITE on zone 'landing'."
+    },
+    {
+      "role": "INGESTION_ROLE",
+      "zone": "patient_history",
+      "action": "write",
+      "resource": "data/silver/patient_history/",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "reason": "Role 'INGESTION_ROLE' DENIED WRITE on zone 'patient_history' under least-privilege policy."
+    },
+    {
+      "role": "TRANSFORMATION_ROLE",
+      "zone": "bronze",
+      "action": "read",
+      "resource": "data/bronze/billing/",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "reason": "Role 'TRANSFORMATION_ROLE' granted READ on zone 'bronze'."
+    },
+    {
+      "role": "TRANSFORMATION_ROLE",
+      "zone": "silver",
+      "action": "write",
+      "resource": "data/silver/billing/",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "reason": "Role 'TRANSFORMATION_ROLE' granted WRITE on zone 'silver'."
+    },
+    {
+      "role": "ANALYTICS_ROLE",
+      "zone": "gold",
+      "action": "read",
+      "resource": "data/gold/clinic_performance/",
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "reason": "Role 'ANALYTICS_ROLE' granted READ on zone 'gold'."
+    },
+    {
+      "role": "ANALYTICS_ROLE",
+      "zone": "bronze",
+      "action": "read",
+      "resource": "data/bronze/patients/",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "reason": "Role 'ANALYTICS_ROLE' DENIED READ on zone 'bronze' under least-privilege policy."
+    },
+    {
+      "role": "ANALYTICS_ROLE",
+      "zone": "gold",
+      "action": "write",
+      "resource": "data/gold/revenue_analytics/",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "reason": "Role 'ANALYTICS_ROLE' DENIED WRITE on zone 'gold' under least-privilege policy."
+    },
+    {
+      "role": "ANALYTICS_ROLE",
+      "zone": "patient_history",
+      "action": "read",
+      "resource": "data/silver/patient_history/",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "reason": "Role 'ANALYTICS_ROLE' DENIED READ on zone 'patient_history' under least-privilege policy."
+    },
+    {
+      "role": "UNKNOWN_ROLE",
+      "zone": "gold",
+      "action": "read",
+      "resource": "data/gold/clinic_performance/",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "reason": "Unknown role 'UNKNOWN_ROLE' denied by default-deny policy."
+    }
+  ]
+}

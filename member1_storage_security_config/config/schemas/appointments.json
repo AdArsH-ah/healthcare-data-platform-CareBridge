@@ -1,0 +1,25 @@
+{
+  "entity": "appointments",
+  "version": "1.0",
+  "primary_key": ["appointment_id"],
+  "required_columns": ["appointment_id", "patient_id", "clinic_id", "appointment_datetime", "appointment_status", "booking_channel", "updated_at"],
+  "columns": {
+    "appointment_id": {"type": "string", "nullable": false},
+    "patient_id": {"type": "string", "nullable": false},
+    "clinic_id": {"type": "string", "nullable": false},
+    "appointment_datetime": {"type": "timestamp", "nullable": false},
+    "appointment_status": {"type": "string", "nullable": false},
+    "booking_channel": {"type": "string", "nullable": false},
+    "updated_at": {"type": "timestamp", "nullable": false}
+  },
+  "column_aliases": {
+    "appt_id": "appointment_id",
+    "pat_id": "patient_id",
+    "centre_id": "clinic_id",
+    "appt_datetime": "appointment_datetime",
+    "appt_dt": "appointment_datetime",
+    "status": "appointment_status",
+    "channel": "booking_channel",
+    "last_updated": "updated_at"
+  }
+}

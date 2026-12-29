@@ -1,0 +1,97 @@
+# CareBridge Enterprise Azure Lakehouse & Historical Analytics Platform
+project:
+  name: CareBridge Lakehouse Control Center
+  version: "1.0.0"
+  domain: Healthcare Network Operations
+  execution_mode: local_simulation
+  note: >
+    Local simulation uses Delta Lake (delta-rs / PySpark when JVM available),
+    DuckDB analytical serving, local ADLS Gen2 zone layout, and RBAC/ACL policy
+    enforcement. Azure deployment artifacts live under azure/ and are clearly
+    distinguished from locally simulated components.
+
+paths:
+  base_data: data
+  generated: data/generated
+  landing: data/landing
+  bronze: data/bronze
+  silver: data/silver
+  gold: data/gold
+  quarantine: data/quarantine
+  metadata: data/metadata
+  checkpoints: data/checkpoints
+  logs: data/logs
+  duckdb_path: data/gold/carebridge.duckdb
+  source_config: config/source_config.json
+  schemas_dir: config/schemas
+  reports_quality: reports/quality
+  reports_reconciliation: reports/reconciliation
+  reports_failure_tests: reports/failure_tests
+  reports_analytics: reports/analytics
+  reports_lineage: reports/lineage
+  sql_dir: analytics/sql
+
+data_generation:
+  seed: 42
+  num_clinics: 12
+  num_patients: 4500
+  num_appointments: 16500
+  num_visits: 11200
+  num_billing: 6200
+  num_payments: 5800
+  num_cdc_events: 420
+  start_date: "2024-01-01"
+  end_date: "2025-03-31"
+  duplicate_rate: 0.025
+  invalid_rate: 0.015
+  late_arrival_rate: 0.04
+
+ingestion:
+  max_retries: 3
+  retry_backoff_seconds: 0.25
+  checksum_algorithm: sha256
+  fail_on_schema_drift_default: false
+
+processing:
+  engine: auto   # pyspark | delta_rs | auto
+  enable_zorder_or_compact: true
+  soft_delete_enabled: true
+  watermark_column_default: updated_at
+  silver_partitions:
+    appointments: ["appointment_month"]
+    visits: ["visit_month"]
+    billing: ["bill_month"]
+
+data_quality:
+  block_gold_on_critical_failure: true
+  reconciliation_amount_tolerance: 0.01
+  reconciliation_count_tolerance: 0
+  unusual_bill_amount_threshold: 50000.0
+  late_arrival_days_threshold: 7
+
+security:
+  sensitive_columns:
+    - full_name
+    - date_of_birth
+  default_dashboard_role: ANALYTICS_ROLE
+  retention_days:
+    landing: 90
+    bronze: 365
+    silver: 1095
+    gold: 1825
+    quarantine: 180
+    audit_logs: 2555
+
+environments:
+  dev:
+    storage_account: stcarebridgedev001
+    database: sqldb-carebridge-dev
+    log_level: DEBUG
+  test:
+    storage_account: stcarebridgetest001
+    database: sqldb-carebridge-test
+    log_level: INFO
+  prod:
+    storage_account: stcarebridgeprod001
+    database: sqldb-carebridge-prod
+    log_level: WARNING

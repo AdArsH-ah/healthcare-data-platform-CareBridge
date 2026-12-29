@@ -1,0 +1,21 @@
+{
+  "entity": "visits",
+  "version": "1.0",
+  "primary_key": ["visit_id"],
+  "required_columns": ["visit_id", "appointment_id", "patient_id", "clinic_id", "visit_datetime", "visit_type", "visit_status"],
+  "columns": {
+    "visit_id": {"type": "string", "nullable": false},
+    "appointment_id": {"type": "string", "nullable": false},
+    "patient_id": {"type": "string", "nullable": false},
+    "clinic_id": {"type": "string", "nullable": false},
+    "visit_datetime": {"type": "timestamp", "nullable": false},
+    "visit_type": {"type": "string", "nullable": false},
+    "visit_status": {"type": "string", "nullable": false}
+  },
+  "column_aliases": {
+    "encounter_id": "visit_id",
+    "appt_id": "appointment_id",
+    "visit_dt": "visit_datetime",
+    "status": "visit_status"
+  }
+}

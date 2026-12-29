@@ -1,0 +1,14 @@
+{
+  "entity": "cdc_changes",
+  "version": "1.0",
+  "primary_key": ["entity", "business_key", "source_sequence"],
+  "required_columns": ["entity", "business_key", "operation", "source_sequence", "event_timestamp", "payload"],
+  "columns": {
+    "entity": {"type": "string", "nullable": false},
+    "business_key": {"type": "string", "nullable": false},
+    "operation": {"type": "string", "nullable": false},
+    "source_sequence": {"type": "int", "nullable": false},
+    "event_timestamp": {"type": "timestamp", "nullable": false},
+    "payload": {"type": "object", "nullable": false}
+  }
+}

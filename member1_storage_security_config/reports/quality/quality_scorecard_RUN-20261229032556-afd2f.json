@@ -1,0 +1,251 @@
+{
+  "run_id": "RUN-20261229032556-afd2f",
+  "generated_at_utc": "2026-12-29T03:25:57.108047+00:00",
+  "datasets": [
+    {
+      "dataset_name": "clinics",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:56.541114+00:00",
+      "total_records": 12,
+      "deduplicated_records": 12,
+      "accepted_records": 12,
+      "rejected_records": 0,
+      "duplicate_records": 0,
+      "late_arriving_records": 0,
+      "warning_records": 0,
+      "critical_rule_counts": {},
+      "warning_rule_counts": {},
+      "rejection_rate_pct": 0.0,
+      "quality_status": "PASS",
+      "schema_drift": {
+        "entity": "clinics",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 12,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 12,
+        "version": 0
+      }
+    },
+    {
+      "dataset_name": "patients",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:56.569616+00:00",
+      "total_records": 4548,
+      "deduplicated_records": 4503,
+      "accepted_records": 4500,
+      "rejected_records": 3,
+      "duplicate_records": 45,
+      "late_arriving_records": 0,
+      "warning_records": 0,
+      "critical_rule_counts": {
+        "NULL_BUSINESS_KEY:patient_id": 1,
+        "INVALID_TIMESTAMP:updated_at": 1,
+        "INVALID_DATE_RANGE:date_of_birth_AFTER_registration_date": 1
+      },
+      "warning_rule_counts": {},
+      "rejection_rate_pct": 0.066,
+      "quality_status": "PASS_WITH_REJECTIONS",
+      "schema_drift": {
+        "entity": "patients",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 4500,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 4500,
+        "version": 0
+      }
+    },
+    {
+      "dataset_name": "appointments",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:56.672786+00:00",
+      "total_records": 16885,
+      "deduplicated_records": 16505,
+      "accepted_records": 16501,
+      "rejected_records": 4,
+      "duplicate_records": 380,
+      "late_arriving_records": 120,
+      "warning_records": 121,
+      "critical_rule_counts": {
+        "NULL_BUSINESS_KEY:appointment_id": 1,
+        "INVALID_TIMESTAMP:appointment_datetime": 1,
+        "INVALID_PATIENT_REF": 1,
+        "UNKNOWN_CLINIC_ID": 1
+      },
+      "warning_rule_counts": {
+        "UNEXPECTED_STATUS:appointment_status": 1,
+        "LATE_ARRIVING_OVER_7D": 120
+      },
+      "rejection_rate_pct": 0.024,
+      "quality_status": "PASS_WITH_REJECTIONS",
+      "schema_drift": {
+        "entity": "appointments",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 16501,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 16501,
+        "version": 0
+      }
+    },
+    {
+      "dataset_name": "visits",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:56.859252+00:00",
+      "total_records": 11313,
+      "deduplicated_records": 11203,
+      "accepted_records": 11200,
+      "rejected_records": 3,
+      "duplicate_records": 110,
+      "late_arriving_records": 0,
+      "warning_records": 0,
+      "critical_rule_counts": {
+        "NULL_BUSINESS_KEY:visit_id": 1,
+        "INVALID_APPOINTMENT_REF": 1,
+        "UNKNOWN_CLINIC_ID": 1
+      },
+      "warning_rule_counts": {},
+      "rejection_rate_pct": 0.027,
+      "quality_status": "PASS_WITH_REJECTIONS",
+      "schema_drift": {
+        "entity": "visits",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 11200,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 11200,
+        "version": 0
+      }
+    },
+    {
+      "dataset_name": "billing",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:56.982249+00:00",
+      "total_records": 6293,
+      "deduplicated_records": 6203,
+      "accepted_records": 6200,
+      "rejected_records": 3,
+      "duplicate_records": 90,
+      "late_arriving_records": 30,
+      "warning_records": 31,
+      "critical_rule_counts": {
+        "NULL_BUSINESS_KEY:bill_id": 1,
+        "NEGATIVE_AMOUNT:gross_amount": 1,
+        "NEGATIVE_AMOUNT:net_amount": 1,
+        "INVALID_VISIT_REF": 1
+      },
+      "warning_rule_counts": {
+        "LATE_ARRIVING_OVER_7D": 30,
+        "UNUSUAL_AMOUNT_GT_50000": 1
+      },
+      "rejection_rate_pct": 0.048,
+      "quality_status": "PASS_WITH_REJECTIONS",
+      "schema_drift": {
+        "entity": "billing",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 6200,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 6200,
+        "version": 0
+      }
+    },
+    {
+      "dataset_name": "payments",
+      "batch_id": "RUN-20261229032556-afd2f",
+      "evaluated_at_utc": "2026-12-29T03:25:57.076394+00:00",
+      "total_records": 5598,
+      "deduplicated_records": 5523,
+      "accepted_records": 5521,
+      "rejected_records": 2,
+      "duplicate_records": 75,
+      "late_arriving_records": 0,
+      "warning_records": 0,
+      "critical_rule_counts": {
+        "NEGATIVE_AMOUNT:payment_amount": 1,
+        "INVALID_BILL_REF": 1
+      },
+      "warning_rule_counts": {},
+      "rejection_rate_pct": 0.036,
+      "quality_status": "PASS_WITH_REJECTIONS",
+      "schema_drift": {
+        "entity": "payments",
+        "schema_version": "1.0",
+        "drift_detected": false,
+        "severity": "NONE",
+        "missing_required_columns": [],
+        "unexpected_columns": [],
+        "type_mismatches": [],
+        "action": "NO_DRIFT"
+      },
+      "column_renames": [],
+      "merge_stats": {
+        "mode": "INITIAL_WRITE",
+        "inserted": 5521,
+        "updated": 0,
+        "ignored_stale": 0,
+        "total_target_rows": 5521,
+        "version": 0
+      }
+    }
+  ],
+  "summary": {
+    "total_records": 44649,
+    "accepted_records": 43934,
+    "rejected_records": 15,
+    "duplicate_records": 700,
+    "late_arriving_records": 150,
+    "warning_records": 152
+  }
+}

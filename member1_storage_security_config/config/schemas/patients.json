@@ -1,0 +1,24 @@
+{
+  "entity": "patients",
+  "version": "1.0",
+  "primary_key": ["patient_id"],
+  "required_columns": ["patient_id", "full_name", "date_of_birth", "city", "registration_date", "source_system", "updated_at"],
+  "sensitive_columns": ["full_name", "date_of_birth"],
+  "columns": {
+    "patient_id": {"type": "string", "nullable": false},
+    "full_name": {"type": "string", "nullable": false},
+    "date_of_birth": {"type": "date", "nullable": false},
+    "city": {"type": "string", "nullable": false},
+    "registration_date": {"type": "date", "nullable": false},
+    "source_system": {"type": "string", "nullable": false},
+    "updated_at": {"type": "timestamp", "nullable": false}
+  },
+  "column_aliases": {
+    "pat_id": "patient_id",
+    "patient_name": "full_name",
+    "dob": "date_of_birth",
+    "reg_date": "registration_date",
+    "last_updated": "updated_at",
+    "modified_at": "updated_at"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "entity": "clinics",
+  "version": "1.0",
+  "primary_key": ["clinic_id"],
+  "required_columns": ["clinic_id", "clinic_name", "city", "region", "active_flag"],
+  "columns": {
+    "clinic_id": {"type": "string", "nullable": false},
+    "clinic_name": {"type": "string", "nullable": false},
+    "city": {"type": "string", "nullable": false},
+    "region": {"type": "string", "nullable": false},
+    "active_flag": {"type": "boolean", "nullable": false}
+  },
+  "column_aliases": {
+    "centre_id": "clinic_id",
+    "center_id": "clinic_id",
+    "clinic_code": "clinic_id",
+    "facility_name": "clinic_name",
+    "is_active": "active_flag"
+  }
+}

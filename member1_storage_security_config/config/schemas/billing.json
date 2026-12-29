@@ -1,0 +1,25 @@
+{
+  "entity": "billing",
+  "version": "1.0",
+  "primary_key": ["bill_id"],
+  "required_columns": ["bill_id", "visit_id", "bill_date", "gross_amount", "discount_amount", "net_amount", "bill_status", "updated_at"],
+  "columns": {
+    "bill_id": {"type": "string", "nullable": false},
+    "visit_id": {"type": "string", "nullable": false},
+    "bill_date": {"type": "date", "nullable": false},
+    "gross_amount": {"type": "float", "nullable": false},
+    "discount_amount": {"type": "float", "nullable": false},
+    "net_amount": {"type": "float", "nullable": false},
+    "bill_status": {"type": "string", "nullable": false},
+    "updated_at": {"type": "timestamp", "nullable": false}
+  },
+  "column_aliases": {
+    "invoice_id": "bill_id",
+    "gross_amt": "gross_amount",
+    "discount_amt": "discount_amount",
+    "net_amt": "net_amount",
+    "total_amount": "net_amount",
+    "status": "bill_status",
+    "last_updated": "updated_at"
+  }
+}

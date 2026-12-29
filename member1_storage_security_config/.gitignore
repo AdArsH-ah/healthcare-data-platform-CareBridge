@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local overrides
+.env
+*.pem
+*.key
+*.pfx
+*.secret
+credentials.json
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime temp / scratch
+spark-warehouse/
+metastore_db/
+derby.log
+*.tmp
+logs/*.log
